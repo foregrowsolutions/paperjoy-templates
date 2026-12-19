@@ -25,6 +25,7 @@ from base_templates import BASE  # noqa: E402
 from new_templates import NEW  # noqa: E402
 from occasions import OCCASIONS  # noqa: E402
 import text_fit  # noqa: E402
+import redesign  # noqa: E402
 
 # occasions for the templates that came from the app
 BASE_OCCASIONS = {"fs-diwali": "diwali"}
@@ -60,6 +61,7 @@ def main():
         t["occasion"] = BASE_OCCASIONS.get(t["id"])
     templates = BASE + NEW
     text_fit.apply(templates)
+    redesign.apply(templates)
     ids = [t["id"] for t in templates]
     dup = {i for i in ids if ids.count(i) > 1}
     assert not dup, f"repeated template ids: {dup}"
