@@ -271,8 +271,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 2,
-   "description": "Modern letterhead with a flowing wave header and contact footer. Perfect for quotations and office letters.",
+   "version": 3,
+   "description": "Flowing gradient wave header and matching footer. Perfect for quotations and office letters.",
    "tags": [
     "business",
     "office",
@@ -281,9 +281,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-wave/v2.json",
+   "path": "templates/lh-wave/v3.json",
    "bytes": 152,
-   "sha256": "c7fbadb2017d7ec489c020e94302a90b832122c52466a3e2b3f0944e2b8c7388"
+   "sha256": "701d87f3193cd39161ed3d9fcb84a124760ab9fd70f902eb3f6cab291229265a"
   },
   {
    "id": "lh-band",
@@ -291,8 +291,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Confident full-width colour band with contacts in the header.",
+   "version": 2,
+   "description": "Angled colour panel with your logo, and phone, e-mail and website on the right.",
    "tags": [
     "business",
     "corporate",
@@ -301,9 +301,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-band/v1.json",
-   "bytes": 152,
-   "sha256": "93af9dfb86676460cbc9b54da236d1e2e3ca8f0968ddc2f604412f2ed81ba2d6"
+   "path": "templates/lh-band/v2.json",
+   "bytes": 153,
+   "sha256": "7a454e649ba3722c1151d3637078bd5535920f61e3438bc154068d0ee605b21f"
   },
   {
    "id": "lh-classic",
@@ -311,8 +311,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Centred heading with a double rule — timeless and formal.",
+   "version": 2,
+   "description": "Centred crest with an ornamental rule and a fine page border — timeless and formal.",
    "tags": [
     "formal",
     "legal",
@@ -321,9 +321,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-classic/v1.json",
-   "bytes": 158,
-   "sha256": "c34077645a2997153a43689347f1223975483fc6ccc802dc38be9a212d385b71"
+   "path": "templates/lh-classic/v2.json",
+   "bytes": 156,
+   "sha256": "043f4e59300c473929c64f8d385483463b03e7846320d34fd1439245c5995de2"
   },
   {
    "id": "lh-minimal",
@@ -331,8 +331,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Clean layout with a slim side accent bar.",
+   "version": 2,
+   "description": "Clean layout with soft overlapping circles in the corners.",
    "tags": [
     "minimal",
     "clean",
@@ -341,9 +341,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-minimal/v1.json",
-   "bytes": 158,
-   "sha256": "76e224243a78c109ae76d44987107460c465fd294c180ffa151cc17a711525ed"
+   "path": "templates/lh-minimal/v2.json",
+   "bytes": 154,
+   "sha256": "c059f7839064c322f4c7d4ef70a1cfc99a2eacd66d97531144d52ea0629ffec3"
   },
   {
    "id": "lh-corner",
@@ -351,8 +351,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": true,
-   "version": 1,
-   "description": "Geometric corner accents for creative studios and agencies.",
+   "version": 2,
+   "description": "Bold geometric facets in the corners for creative studios and agencies.",
    "tags": [
     "creative",
     "geometric"
@@ -360,9 +360,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-corner/v1.json",
-   "bytes": 156,
-   "sha256": "b43b05ddb9f5405b8a157db652be7a72b39b4d4bb8e21e4bdcc04d69f28283c7"
+   "path": "templates/lh-corner/v2.json",
+   "bytes": 155,
+   "sha256": "02f9f18b9aab28824e6c1402d64c1786c9fd007d15158af45811bc1ccf5d13e7"
   },
   {
    "id": "bd-balloons",
@@ -1621,8 +1621,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Traditional maroon and gold letterhead for trusts, schools and family businesses.",
+   "version": 2,
+   "description": "Maroon and gold crest with a framed page, for trusts, schools and family businesses.",
    "tags": [
     "traditional",
     "maroon",
@@ -1632,9 +1632,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-royal/v1.json",
-   "bytes": 156,
-   "sha256": "d4ab607fc95b93f98152acfaa492a095a4dc1b2685982d9ad8a474f6565b6d5a"
+   "path": "templates/lh-royal/v2.json",
+   "bytes": 154,
+   "sha256": "897452c178c1eb275d809bf04c6808590123cafd4c222fa812ed6cb7d397647b"
   },
   {
    "id": "lh-teal",
@@ -1642,8 +1642,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Fresh teal wave letterhead for clinics, consultants and startups.",
+   "version": 2,
+   "description": "Fresh teal gradient waves for clinics, consultants and startups.",
    "tags": [
     "clinic",
     "medical",
@@ -1653,18 +1653,18 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-teal/v1.json",
+   "path": "templates/lh-teal/v2.json",
    "bytes": 152,
-   "sha256": "357d3d256fcc1bb3aca1f6dfad33405791aa1ce321bcdc1f49b3a8d398f8be32"
+   "sha256": "b47fcf53f1469dbddc6b994d1e238a0e9b9926689d0e2ed34f6c547053edee18"
   },
   {
    "id": "lh-charcoal",
-   "title": "Charcoal Band",
+   "title": "Charcoal & Gold",
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Serious charcoal band letterhead for law firms and CAs.",
+   "version": 2,
+   "description": "Serious charcoal and gold letterhead with a serif name, for law firms and CAs.",
    "tags": [
     "legal",
     "ca",
@@ -1675,9 +1675,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-charcoal/v1.json",
-   "bytes": 156,
-   "sha256": "3662a19649900d7a8787c46e0cc0c306b6a7b878c8f3c9070f5ac21e9d062bb1"
+   "path": "templates/lh-charcoal/v2.json",
+   "bytes": 158,
+   "sha256": "31deb88e27678a6aeb579115045d61310ebf817bad9b41b31536f9b190433daa"
   },
   {
    "id": "lh-navy-corner",
@@ -1685,8 +1685,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Confident navy and orange corner letterhead for builders, agencies and traders.",
+   "version": 2,
+   "description": "Confident navy and orange facets for builders, agencies and traders.",
    "tags": [
     "corner",
     "navy",
@@ -1697,9 +1697,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-navy-corner/v1.json",
-   "bytes": 161,
-   "sha256": "b0fbc626ff8080fb108230a0968e71cad283e5ab7d7275b87eeb298412664c27"
+   "path": "templates/lh-navy-corner/v2.json",
+   "bytes": 160,
+   "sha256": "17ea3d3583c2ce1a08da9422f83efe94a099876bb4b831a3d5580ef756ef7572"
   },
   {
    "id": "lh-sage",
@@ -1707,8 +1707,8 @@
    "kind": "letterhead",
    "category": "Letterhead",
    "premium": false,
-   "version": 1,
-   "description": "Calm sage-green minimal letterhead for wellness, yoga and organic brands.",
+   "version": 2,
+   "description": "Calm sage-green circles for wellness, yoga and organic brands.",
    "tags": [
     "minimal",
     "green",
@@ -1719,9 +1719,9 @@
    "occasion": null,
    "w": 420,
    "h": 594,
-   "path": "templates/lh-sage/v1.json",
-   "bytes": 155,
-   "sha256": "9a0dfac23d2cf50546042dcfa3188a8f7598196e0a18700b32bcf8b6439153bb"
+   "path": "templates/lh-sage/v2.json",
+   "bytes": 151,
+   "sha256": "60aecd1d928a200c0b66bf1a58f207229b953fb217005548513530d66f646983"
   },
   {
    "id": "bd-unicorn",

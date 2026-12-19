@@ -11,9 +11,39 @@ from redesign_posters import REDESIGN as POSTERS
 
 REDESIGN = {**CARDS, **FESTIVALS, **INVITES, **POSTERS}
 
+
+def _c(h):
+    return int("ff" + h.lstrip("#"), 16)
+
+
+# Letterheads move to the new header styles (app version with Flow/Split/Crest/Arc/Facet/Ribbon).
+# id: (style, main colour, accent, title, description)
+LETTERHEADS = {
+    "lh-wave": ("Flow", "#5b3fd6", "#9d8cff", "Corporate Wave", "Flowing gradient wave header and matching footer. Perfect for quotations and office letters."),
+    "lh-teal": ("Flow", "#0f766e", "#5eead4", "Teal Wave", "Fresh teal gradient waves for clinics, consultants and startups."),
+    "lh-band": ("Split", "#0f4c81", "#5aa9e6", "Bold Band", "Angled colour panel with your logo, and phone, e-mail and website on the right."),
+    "lh-charcoal": ("Ribbon", "#1f2937", "#c9a227", "Charcoal & Gold", "Serious charcoal and gold letterhead with a serif name, for law firms and CAs."),
+    "lh-classic": ("Crest", "#7a5c2e", "#c9a24a", "Classic Serif", "Centred crest with an ornamental rule and a fine page border — timeless and formal."),
+    "lh-royal": ("Crest", "#7a1022", "#d4a017", "Royal Maroon", "Maroon and gold crest with a framed page, for trusts, schools and family businesses."),
+    "lh-minimal": ("Arc", "#16805a", "#4cc79a", "Modern Minimal", "Clean layout with soft overlapping circles in the corners."),
+    "lh-sage": ("Arc", "#4d7c5a", "#a7c4a0", "Sage Minimal", "Calm sage-green circles for wellness, yoga and organic brands."),
+    "lh-corner": ("Facet", "#e0582b", "#ffb347", "Geo Corner", "Bold geometric facets in the corners for creative studios and agencies."),
+    "lh-navy-corner": ("Facet", "#1e3a5f", "#f97316", "Navy Corner", "Confident navy and orange facets for builders, agencies and traders."),
+}
+
 # The version each template had before this redesign; the redesign is that version + 1.
 # Kept fixed so later builds don't raise the version again.
 BEFORE = {
+    "lh-wave": 2,
+    "lh-band": 1,
+    "lh-classic": 1,
+    "lh-minimal": 1,
+    "lh-corner": 1,
+    "lh-royal": 1,
+    "lh-teal": 1,
+    "lh-charcoal": 1,
+    "lh-navy-corner": 1,
+    "lh-sage": 1,
     "bd-balloons": 2,
     "bd-confetti": 2,
     "an-hearts": 2,
@@ -89,6 +119,12 @@ def apply(templates):
     unknown = set(REDESIGN) - ids
     assert not unknown, f"redesign for unknown templates: {unknown}"
     for t in templates:
+        if t["id"] in LETTERHEADS:
+            style, col, acc, title, desc = LETTERHEADS[t["id"]]
+            t["letterhead"] = {"style": style, "color": _c(col), "accent": _c(acc)}
+            t["title"], t["description"] = title, desc
+            t["version"] = BEFORE.get(t["id"], t["version"]) + 1
+            continue
         d = REDESIGN.get(t["id"])
         if d is None:
             continue

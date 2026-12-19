@@ -34,6 +34,8 @@ class Kind:
 
 class LhStyle:
     Wave, Band, Classic, Minimal, Corner = "Wave", "Band", "Classic", "Minimal", "Corner"
+    # added in the December 2026 redesign; older apps read these as Minimal
+    Flow, Split, Crest, Arc, Facet, Ribbon = "Flow", "Split", "Crest", "Arc", "Facet", "Ribbon"
 
 
 V, H, P, B = Font.Script, Font.Handwritten, Font.Elegant, Font.Display
