@@ -1678,6 +1678,201 @@
    "path": "templates/lh-charcoal/v1.json",
    "bytes": 156,
    "sha256": "3662a19649900d7a8787c46e0cc0c306b6a7b878c8f3c9070f5ac21e9d062bb1"
+  },
+  {
+   "id": "lh-navy-corner",
+   "title": "Navy Corner",
+   "kind": "letterhead",
+   "category": "Letterhead",
+   "premium": false,
+   "version": 1,
+   "description": "Confident navy and orange corner letterhead for builders, agencies and traders.",
+   "tags": [
+    "corner",
+    "navy",
+    "orange",
+    "construction",
+    "agency"
+   ],
+   "occasion": null,
+   "w": 420,
+   "h": 594,
+   "path": "templates/lh-navy-corner/v1.json",
+   "bytes": 161,
+   "sha256": "b0fbc626ff8080fb108230a0968e71cad283e5ab7d7275b87eeb298412664c27"
+  },
+  {
+   "id": "lh-sage",
+   "title": "Sage Minimal",
+   "kind": "letterhead",
+   "category": "Letterhead",
+   "premium": false,
+   "version": 1,
+   "description": "Calm sage-green minimal letterhead for wellness, yoga and organic brands.",
+   "tags": [
+    "minimal",
+    "green",
+    "wellness",
+    "organic",
+    "yoga"
+   ],
+   "occasion": null,
+   "w": 420,
+   "h": 594,
+   "path": "templates/lh-sage/v1.json",
+   "bytes": 155,
+   "sha256": "9a0dfac23d2cf50546042dcfa3188a8f7598196e0a18700b32bcf8b6439153bb"
+  },
+  {
+   "id": "bd-unicorn",
+   "title": "Unicorn Dreams",
+   "kind": "card",
+   "category": "Birthday",
+   "premium": false,
+   "version": 1,
+   "description": "Magical pastel unicorn birthday card for little girls, with a round photo.",
+   "tags": [
+    "birthday",
+    "kids",
+    "unicorn",
+    "girl",
+    "pastel"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 375,
+   "path": "templates/bd-unicorn/v1.json",
+   "bytes": 1197,
+   "sha256": "24b06715df8eed27669412d2a29d05e8f16d178532f1f04579182d97e85392eb"
+  },
+  {
+   "id": "bd-golden-50",
+   "title": "Golden Fifty",
+   "kind": "card",
+   "category": "Birthday",
+   "premium": false,
+   "version": 1,
+   "description": "Elegant black and gold card for a 50th (or any milestone) birthday.",
+   "tags": [
+    "birthday",
+    "50th",
+    "milestone",
+    "gold",
+    "elegant"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 375,
+   "path": "templates/bd-golden-50/v1.json",
+   "bytes": 1109,
+   "sha256": "8721ecbfdea7eeb588d9453363c7926f114d9f262e95bc1668ac047ecf0f5196"
+  },
+  {
+   "id": "bd-bestie",
+   "title": "Birthday Bestie",
+   "kind": "card",
+   "category": "Birthday",
+   "premium": false,
+   "version": 1,
+   "description": "Fun, bright birthday card for your best friend, with a photo of you two.",
+   "tags": [
+    "birthday",
+    "friend",
+    "bestie",
+    "photo",
+    "fun"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 375,
+   "path": "templates/bd-bestie/v1.json",
+   "bytes": 1216,
+   "sha256": "53d4b8951f60f8ebd5b67cf74a7fd7ca2b6a8f4810a07b6046e95cae2db79323"
+  },
+  {
+   "id": "inv-silver-jubilee",
+   "title": "Silver Jubilee",
+   "kind": "invite",
+   "category": "Anniversary",
+   "premium": false,
+   "version": 1,
+   "description": "Graceful silver invitation for a 25th wedding anniversary celebration.",
+   "tags": [
+    "anniversary",
+    "25th",
+    "silver jubilee",
+    "invitation"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 420,
+   "path": "templates/inv-silver-jubilee/v1.json",
+   "bytes": 2168,
+   "sha256": "a505b185b3825254878bd6c3fabd058752052d6d61009eef7e7a693427afaca8"
+  },
+  {
+   "id": "inv-anniv-dinner",
+   "title": "Anniversary Dinner",
+   "kind": "invite",
+   "category": "Anniversary",
+   "premium": false,
+   "version": 1,
+   "description": "Warm rose-gold invitation to an anniversary dinner, with a couple photo.",
+   "tags": [
+    "anniversary",
+    "dinner",
+    "couple",
+    "photo",
+    "invitation"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 420,
+   "path": "templates/inv-anniv-dinner/v1.json",
+   "bytes": 1660,
+   "sha256": "44ef37809968520e3354136fbb6eb0c87f61e6dbb2ff75eedf98cbb28ebe9526"
+  },
+  {
+   "id": "baby-girl",
+   "title": "It's a Girl!",
+   "kind": "card",
+   "category": "New Baby",
+   "premium": false,
+   "version": 1,
+   "description": "Sweet pink card to announce the arrival of a baby girl, with her photo and details.",
+   "tags": [
+    "baby",
+    "girl",
+    "birth announcement",
+    "newborn"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 375,
+   "path": "templates/baby-girl/v1.json",
+   "bytes": 1242,
+   "sha256": "a11d0aa661adf28ebd1f148669c2181357c6977f2600bd7cff79451d422031e1"
+  },
+  {
+   "id": "baby-boy",
+   "title": "It's a Boy!",
+   "kind": "card",
+   "category": "New Baby",
+   "premium": false,
+   "version": 1,
+   "description": "Cheerful blue card to announce the arrival of a baby boy, with his photo and details.",
+   "tags": [
+    "baby",
+    "boy",
+    "birth announcement",
+    "newborn"
+   ],
+   "occasion": null,
+   "w": 300,
+   "h": 375,
+   "path": "templates/baby-boy/v1.json",
+   "bytes": 1240,
+   "sha256": "e779fb66a5c0a3a39d90d93ab75c055df2d5e721ac7575f9c848907f1fa50deb"
   }
  ]
 }
