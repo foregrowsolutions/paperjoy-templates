@@ -1,7 +1,7 @@
 {
  "format": "paperjoy-catalog",
  "v": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "occasions": [
   {
    "id": "new-year",
@@ -390,7 +390,7 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Bold night-sky birthday card with confetti and a personal note.",
    "tags": [
     "birthday",
@@ -400,9 +400,9 @@
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-confetti/v1.json",
+   "path": "templates/bd-confetti/v2.json",
    "bytes": 1924,
-   "sha256": "ba7c1cb3df4a625d08b2f84fa71a2d36da37cceaac65b4ec95af15a35e348532"
+   "sha256": "65c694e5dbad9081be5e029b3ff7e9c15ce0d2ebc541ed540f6c67b7bfe4c71e"
   },
   {
    "id": "an-hearts",
@@ -410,7 +410,7 @@
    "kind": "card",
    "category": "Anniversary",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Romantic pink anniversary card with a round photo frame.",
    "tags": [
     "anniversary",
@@ -420,9 +420,9 @@
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/an-hearts/v1.json",
+   "path": "templates/an-hearts/v2.json",
    "bytes": 1239,
-   "sha256": "e18bbc8921e26f436db8691acc77683a1cd24095188e29e1a57892bef26ca9c8"
+   "sha256": "2e9c72798d6f3e3e760da9f218babd267479c1797989833ccfda55f124060688"
   },
   {
    "id": "an-gold",
@@ -586,7 +586,7 @@
    "kind": "invite",
    "category": "Office Events",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Landscape corporate invitation for meetings and office events.",
    "tags": [
     "office",
@@ -595,9 +595,9 @@
    "occasion": null,
    "w": 420,
    "h": 300,
-   "path": "templates/inv-townhall/v1.json",
+   "path": "templates/inv-townhall/v2.json",
    "bytes": 2551,
-   "sha256": "8740ceb94b7ab5a97b54de8f1a8123d3c269fee7c7af364ee79acefef50a528e"
+   "sha256": "0c0e5f3256b4ca4746d87061f51b182ecddf4d3b93c0b8fd08585a2e0586c1e0"
   },
   {
    "id": "inv-engage",
@@ -605,7 +605,7 @@
    "kind": "invite",
    "category": "Engagement",
    "premium": true,
-   "version": 1,
+   "version": 2,
    "description": "Soft blush engagement invitation with script names.",
    "tags": [
     "engagement",
@@ -614,9 +614,9 @@
    "occasion": null,
    "w": 300,
    "h": 420,
-   "path": "templates/inv-engage/v1.json",
+   "path": "templates/inv-engage/v2.json",
    "bytes": 2023,
-   "sha256": "26c5a6e5d887d638769a413693bcddf3fafba2dbb08b3fd14cf38d2b68fd5d1f"
+   "sha256": "32ef496c162fa29ce9c73c2c25a529db7968432b56c21cd99272a23d0d3e4a74"
   },
   {
    "id": "po-sale",
@@ -624,7 +624,7 @@
    "kind": "poster",
    "category": "Promotional Posters",
    "premium": true,
-   "version": 1,
+   "version": 2,
    "description": "Eye-catching sale poster for shops and promotions.",
    "tags": [
     "sale",
@@ -634,9 +634,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-sale/v1.json",
+   "path": "templates/po-sale/v2.json",
    "bytes": 1910,
-   "sha256": "b97ffe00cf57ef04ff41d89546c78a0080d82f25ed7eac7964e1789163018e4c"
+   "sha256": "984e801ddbfbff3ab199f78e059c8f016f5fc5ecddd337a1ea2e50281e9a2371"
   },
   {
    "id": "po-holi",
@@ -664,7 +664,7 @@
    "kind": "poster",
    "category": "Office Events",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Simple official notice for holidays and announcements.",
    "tags": [
     "notice",
@@ -673,9 +673,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-notice/v1.json",
+   "path": "templates/po-notice/v2.json",
    "bytes": 1799,
-   "sha256": "220d64ea692df385be7689a166f0b592449489424892e62aabb0b0f57a484814"
+   "sha256": "c60fef860980802439eebc08a5c1d64a549be66ce6ea6af923d9923d1240cb56"
   },
   {
    "id": "fs-christmas",
@@ -683,7 +683,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Cosy red and green Christmas card with a tree and snowflakes.",
    "tags": [
     "christmas",
@@ -694,9 +694,9 @@
    "occasion": "christmas",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-christmas/v1.json",
+   "path": "templates/fs-christmas/v2.json",
    "bytes": 1603,
-   "sha256": "8241c25409a710dc5be4f879f1791fa405c23b25630d51cfe13e2e0e1086b1a0"
+   "sha256": "5e1009a0111cc78ad00d7638a569af1e3e36095b6802860f7d5bede9d2839ad1"
   },
   {
    "id": "fs-christmas-photo",
@@ -832,7 +832,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Calm deep-blue Maha Shivratri greeting with a trishul and moon.",
    "tags": [
     "shivratri",
@@ -843,9 +843,9 @@
    "occasion": "maha-shivratri",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-shivratri/v1.json",
+   "path": "templates/fs-shivratri/v2.json",
    "bytes": 1279,
-   "sha256": "9c6bd52c1d0432fbf6c3b2b2a60b04a91e3c34fd07b1b851b8a75160aac23413"
+   "sha256": "7e39efdb97db398c5cd19021aedf3ba7511741bc2a6248aba90cf1b9b167b630"
   },
   {
    "id": "fs-womens-day",
@@ -961,7 +961,7 @@
    "kind": "card",
    "category": "Special Days",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Soft floral Mother's Day card with a photo of you and mom.",
    "tags": [
     "mothers day",
@@ -972,9 +972,9 @@
    "occasion": "mothers-day",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-mothers-day/v1.json",
+   "path": "templates/fs-mothers-day/v2.json",
    "bytes": 1080,
-   "sha256": "1877118dc90a419c18c35fdae350a7f04c574a349b096cbc7f9754d5edc7c0ae"
+   "sha256": "b95dff57d606c964d5220c64b221ddc3f8132fe1c46f2f611532196efc766ff4"
   },
   {
    "id": "fs-fathers-day",
@@ -982,7 +982,7 @@
    "kind": "card",
    "category": "Special Days",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Bold navy Father's Day card for the hero of the family.",
    "tags": [
     "fathers day",
@@ -993,9 +993,9 @@
    "occasion": "fathers-day",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-fathers-day/v1.json",
+   "path": "templates/fs-fathers-day/v2.json",
    "bytes": 1233,
-   "sha256": "87f7cdff8456538dca81ef8d6b59fb1c276a1244ce7dbe0d693c4eaec96abc57"
+   "sha256": "5b7bd8cb842649383c8b2ea416f5fb4b4d7a7b0de5ed0b5635901d44e70e7b8f"
   },
   {
    "id": "fs-independence",
@@ -1003,7 +1003,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Saffron-white-green Independence Day greeting with a flag.",
    "tags": [
     "independence day",
@@ -1015,9 +1015,9 @@
    "occasion": "independence-day",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-independence/v1.json",
+   "path": "templates/fs-independence/v2.json",
    "bytes": 1345,
-   "sha256": "15087a917cc66d80f5663282eb07a869d2ad40a7f1085f1438b5fbe08a52d66f"
+   "sha256": "974f300ed9c52b41e1b54afe0701c456ec82f3904945026fdaf53c15d4f7afa1"
   },
   {
    "id": "fs-rakhi",
@@ -1025,7 +1025,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Bright Raksha Bandhan card for brothers and sisters, with a photo.",
    "tags": [
     "raksha bandhan",
@@ -1037,9 +1037,9 @@
    "occasion": "raksha-bandhan",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-rakhi/v1.json",
+   "path": "templates/fs-rakhi/v2.json",
    "bytes": 1339,
-   "sha256": "7cd08e584aabfc99ab05d02816828d5722a1523cbd442227a84c2e2e099e3e97"
+   "sha256": "ef1596855bf83d953ee9a1e9e72cd171978ce9909b0e5b192289fa7109a9bdb0"
   },
   {
    "id": "fs-janmashtami",
@@ -1153,7 +1153,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Moonlit red Karwa Chauth card with a sieve and diya.",
    "tags": [
     "karwa chauth",
@@ -1165,9 +1165,9 @@
    "occasion": "karwa-chauth",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-karwa-chauth/v1.json",
+   "path": "templates/fs-karwa-chauth/v2.json",
    "bytes": 1044,
-   "sha256": "8132053469a0764f19172155dbf3eccb3ab22b27f53955d6ee245c2992d4515b"
+   "sha256": "7ce9e29775bb8b10dbe9e3506c094b52ed85e411504741bbe831f068310e44c2"
   },
   {
    "id": "fs-diwali-gold",
@@ -1197,7 +1197,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Cheerful Bhai Dooj card with tilak thali and sweets.",
    "tags": [
     "bhai dooj",
@@ -1209,9 +1209,9 @@
    "occasion": "bhai-dooj",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-bhai-dooj/v1.json",
+   "path": "templates/fs-bhai-dooj/v2.json",
    "bytes": 1067,
-   "sha256": "034633f40e75448a089d6d39b999b8e7c21fcec9afdd81d6dfba58568d6f9ba4"
+   "sha256": "786dc1bea7763d3d27f26f8ee0d4ee27f4475755a3c2fb97761bc91c9e78d5a1"
   },
   {
    "id": "fs-chhath",
@@ -1324,7 +1324,7 @@
    "kind": "invite",
    "category": "Family Functions",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Soft pastel baby shower (godh bharai) invitation.",
    "tags": [
     "baby shower",
@@ -1335,9 +1335,9 @@
    "occasion": null,
    "w": 300,
    "h": 420,
-   "path": "templates/inv-baby-shower/v1.json",
+   "path": "templates/inv-baby-shower/v2.json",
    "bytes": 2045,
-   "sha256": "ed4586113c565565d1be06daa291ac2260e655840c7f9cc1c038d52f3a6e643f"
+   "sha256": "7a8b390f8ba6f6fc85106fbe48caee719f40a4c653ec889fb98305c24d7e1aa4"
   },
   {
    "id": "inv-naming",
@@ -1387,7 +1387,7 @@
    "kind": "invite",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Colour-splash Holi party invitation with event details.",
    "tags": [
     "holi",
@@ -1398,9 +1398,9 @@
    "occasion": "holi",
    "w": 300,
    "h": 420,
-   "path": "templates/inv-holi-party/v1.json",
+   "path": "templates/inv-holi-party/v2.json",
    "bytes": 2303,
-   "sha256": "e3c3c8fd401978509d8de2360a9293abeeb5eadd0bed9e72215fe180a3429a2f"
+   "sha256": "daca858b40d488858a95c22d884b453bb9853a2a2f7116d1dc596f45a53be803"
   },
   {
    "id": "inv-garba",
@@ -1493,7 +1493,7 @@
    "kind": "poster",
    "category": "Promotional Posters",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Sparkly New Year offer poster.",
    "tags": [
     "new year",
@@ -1504,9 +1504,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 424,
-   "path": "templates/po-newyear-sale/v1.json",
+   "path": "templates/po-newyear-sale/v2.json",
    "bytes": 1635,
-   "sha256": "be96d71d9d84a8e5f27ca579878c4c82b01c05e42648ae5581bb198149a2d82d"
+   "sha256": "af27695c3b5d4c326d0385f2f43b7412fb366ee32feff12a4e80ee373e55f12b"
   },
   {
    "id": "po-grand-opening",
@@ -1535,7 +1535,7 @@
    "kind": "poster",
    "category": "Office Events",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Clear notice for meetings, AGMs and society announcements.",
    "tags": [
     "meeting",
@@ -1547,9 +1547,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-meeting/v1.json",
+   "path": "templates/po-meeting/v2.json",
    "bytes": 2067,
-   "sha256": "b07af6408f2ae4538f2681cd641d5f9e8964ed4eb6845c8ddd0ae0492bb795c7"
+   "sha256": "1aa2ef540b5c0ad2f8db5acdae25c8539f8bbbe14c2468d80ab3c13562a1f4a9"
   },
   {
    "id": "po-independence",
@@ -1600,7 +1600,7 @@
    "kind": "poster",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Square Ganesh Chaturthi wishes post for WhatsApp status.",
    "tags": [
     "ganesh chaturthi",
@@ -1611,9 +1611,9 @@
    "occasion": "ganesh-chaturthi",
    "w": 300,
    "h": 300,
-   "path": "templates/po-ganesh-status/v1.json",
+   "path": "templates/po-ganesh-status/v2.json",
    "bytes": 1016,
-   "sha256": "952a4cc14a456d82f0d5b93b5fdd80e26b4b7a0f07115b683c3cf5e5909cf93e"
+   "sha256": "67ff4f64765827c0df82b19b1827b20da9f3251ba0ae202ab48c8e787ea8016c"
   },
   {
    "id": "lh-royal",
