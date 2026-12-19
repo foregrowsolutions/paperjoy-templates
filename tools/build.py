@@ -1,0 +1,111 @@
+"""
+Builds the files the Paperjoy app downloads:
+
+  catalog.json                        list of templates, festival dates, sizes and checksums
+  templates/<id>/v<version>.json      one editable template (the design or letterhead)
+
+Run from the repository root:   python3 tools/build.py
+Then commit and push. Phones see the change the next time they open the Templates tab online.
+
+To add a template: add it to tools/new_templates.py (copy one that looks similar).
+To change a template: edit it and raise its version (version=2 …) — phones then offer "Update".
+Old versions stay in the repository so designs people already made are never affected.
+"""
+import datetime
+import hashlib
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+
+from base_templates import BASE  # noqa: E402
+from new_templates import NEW  # noqa: E402
+from occasions import OCCASIONS  # noqa: E402
+
+# occasions for the templates that came from the app
+BASE_OCCASIONS = {"fs-diwali": "diwali"}
+
+KINDS = {"Card", "Invite", "Poster", "Letterhead"}
+EL_TYPES = {"text", "sticker", "shape", "image"}
+FONTS = {"Modern", "Elegant", "Script", "Handwritten", "Display"}
+SHAPES = {"Rect", "Circle", "Pill", "Triangle", "Star", "Line"}
+
+
+def check(t, occasion_ids):
+    where = t["id"]
+    assert t["kind"] in KINDS, f"{where}: unknown kind {t['kind']}"
+    assert t["occasion"] is None or t["occasion"] in occasion_ids, f"{where}: unknown occasion {t['occasion']}"
+    if t["kind"] == "Letterhead":
+        assert t["letterhead"], f"{where}: letterhead missing"
+        return
+    d = t["design"]
+    assert d and d["w"] > 0 and d["h"] > 0, f"{where}: design missing"
+    ids = [e["id"] for e in d["els"]]
+    assert len(ids) == len(set(ids)), f"{where}: repeated element id"
+    for e in d["els"]:
+        assert e["t"] in EL_TYPES, f"{where}: bad element type {e['t']}"
+        assert e["w"] > 0 and e["h"] > 0, f"{where}: element {e['id']} has no size"
+        if e["t"] == "text":
+            assert e["font"] in FONTS and e["text"].strip(), f"{where}: bad text element {e['id']}"
+        if e["t"] == "shape":
+            assert e["shape"] in SHAPES, f"{where}: bad shape {e['id']}"
+
+
+def main():
+    for t in BASE:
+        t["occasion"] = BASE_OCCASIONS.get(t["id"])
+    templates = BASE + NEW
+    ids = [t["id"] for t in templates]
+    dup = {i for i in ids if ids.count(i) > 1}
+    assert not dup, f"repeated template ids: {dup}"
+    occasion_ids = {o["id"] for o in OCCASIONS}
+    for o in OCCASIONS:
+        for dt in o.get("dates", []):
+            datetime.date.fromisoformat(dt)
+        assert ("every" in o) != ("dates" in o), f"{o['id']}: give either every or dates"
+
+    entries = []
+    for t in templates:
+        check(t, occasion_ids)
+        body = {"format": "paperjoy-template", "v": 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
+        if t["kind"] == "Letterhead":
+            body["letterhead"] = t["letterhead"]
+        else:
+            body["design"] = t["design"]
+        data = json.dumps(body, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        rel = f"templates/{t['id']}/v{t['version']}.json"
+        path = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.exists(path):
+            old = open(path, "rb").read()
+            # a published version must never change: phones check its checksum
+            if old != data:
+                sys.exit(f"{rel} already exists with different content. Raise the version of '{t['id']}' instead of changing it.")
+        else:
+            open(path, "wb").write(data)
+        d = t["design"]
+        entries.append({
+            "id": t["id"], "title": t["title"], "kind": t["kind"].lower(), "category": t["category"], "premium": t["premium"],
+            "version": t["version"], "description": t["description"], "tags": t["tags"], "occasion": t["occasion"],
+            "w": d["w"] if d else 420, "h": d["h"] if d else 594,
+            "path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+        })
+
+    catalog = {
+        "format": "paperjoy-catalog", "v": 1,
+        "updated": datetime.date.today().isoformat(),
+        "occasions": OCCASIONS,
+        "templates": entries,
+    }
+    with open(os.path.join(ROOT, "catalog.json"), "w", encoding="utf-8") as f:
+        json.dump(catalog, f, ensure_ascii=False, indent=1)
+    kinds = {k: sum(1 for t in templates if t["kind"] == k) for k in sorted(KINDS)}
+    seasonal = sum(1 for t in templates if t["occasion"])
+    print(f"{len(templates)} templates ({kinds}), {seasonal} tied to {len(OCCASIONS)} occasions")
+
+
+if __name__ == "__main__":
+    main()
