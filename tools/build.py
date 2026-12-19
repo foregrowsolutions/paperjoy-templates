@@ -94,13 +94,19 @@ def main():
             "path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
         })
 
+    out = os.path.join(ROOT, "catalog.json")
+    updated = datetime.date.today().isoformat()
+    if os.path.exists(out):
+        old = json.load(open(out, encoding="utf-8"))
+        if old.get("templates") == entries and old.get("occasions") == OCCASIONS:
+            updated = old.get("updated", updated)
     catalog = {
         "format": "paperjoy-catalog", "v": 1,
-        "updated": datetime.date.today().isoformat(),
+        "updated": updated,
         "occasions": OCCASIONS,
         "templates": entries,
     }
-    with open(os.path.join(ROOT, "catalog.json"), "w", encoding="utf-8") as f:
+    with open(out, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=1)
     kinds = {k: sum(1 for t in templates if t["kind"] == k) for k in sorted(KINDS)}
     seasonal = sum(1 for t in templates if t["occasion"])

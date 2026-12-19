@@ -1,0 +1,43 @@
+# Publishes templates to the app automatically.
+#
+# Whenever template sources in tools/ change on main (pushed from a computer or edited on github.com),
+# this checks every template, rebuilds catalog.json and the template files, and commits them.
+# Phones pick up the new catalogue the next time the app is opened online — no app update needed.
+# If a template has a mistake, this run fails, nothing is published, and GitHub emails the owner.
+name: Publish templates
+
+on:
+  push:
+    branches: [main]
+    paths: ["tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check and build templates
+        run: python3 tools/build.py
+      - name: Publish
+        run: |
+          rm -rf tools/__pycache__
+          git add catalog.json templates
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish"
+            exit 0
+          fi
+          git config user.name "paperjoy-publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish templates"
+          git push

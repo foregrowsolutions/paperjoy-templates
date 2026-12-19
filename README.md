@@ -16,11 +16,19 @@ Don't edit `catalog.json` or the files in `templates/` by hand. They're generate
 
 ## Adding or changing templates
 
-1. Edit `tools/new_templates.py`. To add a template, copy one that looks similar and change it.
-2. Run `python3 tools/build.py` from this folder. It checks every template and rebuilds `catalog.json`.
-3. Commit and push. Phones get the change the next time they open the Templates tab with internet. No app update is needed.
+1. Edit `tools/new_templates.py`. To add a template, copy one that looks similar and change it. You can edit on a computer, or directly on github.com with the pencil icon.
+2. Commit and push to `main`.
 
-To change a template that's already published, raise its `version` (for example `version=2`). The build script refuses to overwrite a published version. Phones that downloaded the old version are then offered **Update**. Designs people already made from the old version never change.
+That's all. The **Publish templates** GitHub Action then:
+- checks every template,
+- rebuilds `catalog.json` and the template files,
+- publishes them.
+
+Phones see the new templates the next time the app is opened, or brought back from the background, with internet. They also see them when someone pulls down on the Templates screen. Each new template gets a **New** badge, and Home shows "N new templates". No app update is needed, including for a new category.
+
+If a template has a mistake, the Action fails and publishes nothing, and GitHub emails you. Its log, under the **Actions** tab, says which template and what's wrong. You can also check before pushing with `python3 tools/build.py`.
+
+To change a template that's already published, raise its `version` (for example `version=2`). The build refuses to overwrite a published version. Phones that downloaded the old version are then offered **Update**. Designs people already made from the old version never change.
 
 Design sizes, in units:
 - Card: 300 × 375
