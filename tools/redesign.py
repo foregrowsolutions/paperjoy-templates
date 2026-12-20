@@ -114,6 +114,18 @@ BEFORE = {
 }
 
 
+def _on_card(e, w, h):
+    """False for a piece that lies wholly outside the card, even after rotation: no one can see it."""
+    import math
+    ex, ey, ew, eh = e["x"], e["y"], e["w"], e["h"]
+    # a rotated box's extent around its centre
+    r = math.radians(e.get("rot") or 0)
+    hw = (abs(ew * math.cos(r)) + abs(eh * math.sin(r))) / 2
+    hh = (abs(ew * math.sin(r)) + abs(eh * math.cos(r))) / 2
+    cx, cy = ex + ew / 2, ey + eh / 2
+    return not (cx + hw < 0 or cy + hh < 0 or cx - hw > w or cy - hh > h)
+
+
 def apply(templates):
     ids = {t["id"] for t in templates}
     unknown = set(REDESIGN) - ids
@@ -133,5 +145,8 @@ def apply(templates):
         old_keys = sorted(e["key"] for e in old["els"] if e.get("key"))
         new_keys = sorted(e["key"] for e in d["els"] if e.get("key"))
         assert old_keys == new_keys, f"{t['id']}: keyed fields changed {old_keys} -> {new_keys}"
-        t["design"] = d
-        t["version"] = BEFORE.get(t["id"], t["version"]) + 1
+        kept = [e for e in d["els"] if _on_card(e, d["w"], d["h"])]
+        trimmed = len(kept) < len(d["els"])
+        t["design"] = {**d, "els": kept}
+        # +2: the first redesign (published) still had pieces outside the card that no one could see
+        t["version"] = BEFORE.get(t["id"], t["version"]) + (2 if trimmed else 1)

@@ -450,7 +450,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Warm festive greeting with glowing diyas and sparkles.",
    "tags": [
     "diwali",
@@ -460,9 +460,9 @@
    "occasion": "diwali",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-diwali/v2.json",
-   "bytes": 20605,
-   "sha256": "696609dbc894c4caa82f4ff01209eb043574b958daeed6b45ed0c15b4804587d"
+   "path": "templates/fs-diwali/v3.json",
+   "bytes": 15217,
+   "sha256": "e179b3b139b6d571db4bb08e47737157300336ce601d6961912a5f13559392f0"
   },
   {
    "id": "ty-bloom",
@@ -644,7 +644,7 @@
    "kind": "poster",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Vibrant festival announcement poster for societies and clubs.",
    "tags": [
     "holi",
@@ -654,9 +654,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-holi/v2.json",
-   "bytes": 10056,
-   "sha256": "984a5a979ef2f7a401b2d5adc4b233dd2f82f4621758c86d8daeb358d5cfc350"
+   "path": "templates/po-holi/v3.json",
+   "bytes": 5301,
+   "sha256": "dcd147496a4f67b2a3a7c68d7381b020310355f864543c508275553c85843408"
   },
   {
    "id": "po-notice",
@@ -853,7 +853,7 @@
    "kind": "card",
    "category": "Special Days",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Elegant purple card to celebrate the women in your life.",
    "tags": [
     "womens day",
@@ -864,9 +864,9 @@
    "occasion": "womens-day",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-womens-day/v2.json",
-   "bytes": 18596,
-   "sha256": "89295157ee18131ffb24d73d2684b0023167ea94fc133943237473db2e6cc4dd"
+   "path": "templates/fs-womens-day/v3.json",
+   "bytes": 7399,
+   "sha256": "10a5d7cb85191ec3b5c9e8a8a5f078c082ed8be3519a979e8d8d24fb460d2d48"
   },
   {
    "id": "fs-eid",
@@ -917,7 +917,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Explosion-of-colours Holi card with gulal splashes.",
    "tags": [
     "holi",
@@ -928,9 +928,9 @@
    "occasion": "holi",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-holi/v2.json",
-   "bytes": 9605,
-   "sha256": "8f43eec7d4a327c5260207a652e103945b3acf4371115b4cef064ce8acadea7a"
+   "path": "templates/fs-holi/v3.json",
+   "bytes": 6583,
+   "sha256": "31e128ad3ae89bc02d1e4f3cfceff94bd24d3fcf21bb3ad3815d66bc50ea0b12"
   },
   {
    "id": "fs-ugadi",
@@ -938,7 +938,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Fresh New-Year greeting for Gudi Padwa and Ugadi with mango leaves.",
    "tags": [
     "gudi padwa",
@@ -951,9 +951,9 @@
    "occasion": "ugadi",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-ugadi/v2.json",
-   "bytes": 13796,
-   "sha256": "837b201596b66d021d2a13219655cdaa9f055ba25bdba690518ec16cacc1ef15"
+   "path": "templates/fs-ugadi/v3.json",
+   "bytes": 8162,
+   "sha256": "85ce959e5850e9e706b372e4e177f22b0275fef94a177218c41cec69380fa7a6"
   },
   {
    "id": "fs-mothers-day",
@@ -1047,7 +1047,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Peacock-blue Janmashtami greeting with a flute and makhan matki.",
    "tags": [
     "janmashtami",
@@ -1058,9 +1058,9 @@
    "occasion": "janmashtami",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-janmashtami/v2.json",
-   "bytes": 16253,
-   "sha256": "f6c1067a5c55063140de6e87f6d64357d06f4ef4ff6c14765d64c446a7e219df"
+   "path": "templates/fs-janmashtami/v3.json",
+   "bytes": 15570,
+   "sha256": "0c2daf944bf694e5c18a887438d851116f44eba9f3fd7c7786819fc99ac425c5"
   },
   {
    "id": "fs-ganesh",
@@ -1111,7 +1111,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Floral pookalam Onam card in yellow and orange.",
    "tags": [
     "onam",
@@ -1122,9 +1122,9 @@
    "occasion": "onam",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-onam/v2.json",
-   "bytes": 20568,
-   "sha256": "5cc50b03defc89a817bc241cd54ba914410b04fd105011af1c4368626020e8a5"
+   "path": "templates/fs-onam/v3.json",
+   "bytes": 18585,
+   "sha256": "3ea090d4742f96fe481d6aba4958949a9c9df704fe833ba89b3eac796a696a11"
   },
   {
    "id": "fs-dussehra",
@@ -1197,7 +1197,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 3,
+   "version": 4,
    "description": "Cheerful Bhai Dooj card with tilak thali and sweets.",
    "tags": [
     "bhai dooj",
@@ -1209,9 +1209,9 @@
    "occasion": "bhai-dooj",
    "w": 300,
    "h": 375,
-   "path": "templates/fs-bhai-dooj/v3.json",
-   "bytes": 18666,
-   "sha256": "52defb2c53bcb342766cf83988ce97fb4d0e742ee2760d0355fbd02580809427"
+   "path": "templates/fs-bhai-dooj/v4.json",
+   "bytes": 7382,
+   "sha256": "b3dc25dc4d35701a1e256014a4f8bfbfc7fe674e6405d735b8f3cce225ba3db3"
   },
   {
    "id": "fs-chhath",
@@ -1387,7 +1387,7 @@
    "kind": "invite",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 3,
+   "version": 4,
    "description": "Colour-splash Holi party invitation with event details.",
    "tags": [
     "holi",
@@ -1398,9 +1398,9 @@
    "occasion": "holi",
    "w": 300,
    "h": 420,
-   "path": "templates/inv-holi-party/v3.json",
-   "bytes": 10749,
-   "sha256": "b1fd6336afd57a814cdeff1624da5464733207767888701472448ce8ff5b4bc5"
+   "path": "templates/inv-holi-party/v4.json",
+   "bytes": 7300,
+   "sha256": "b2bbe68e2ea4ff3593ce116939301bbdbed5b5061f689cd952c6509f12509286"
   },
   {
    "id": "inv-garba",
@@ -1408,7 +1408,7 @@
    "kind": "invite",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Vibrant Navratri Garba and Dandiya night invitation.",
    "tags": [
     "navratri",
@@ -1419,9 +1419,9 @@
    "occasion": "navratri",
    "w": 300,
    "h": 420,
-   "path": "templates/inv-garba/v2.json",
-   "bytes": 17528,
-   "sha256": "932708ef0aafc6cdac2c48984351aa6717bf5575f4d3c148e63a76dcc921e5ff"
+   "path": "templates/inv-garba/v3.json",
+   "bytes": 12332,
+   "sha256": "5a00711843c14ebcbd27106f97afe2c96690e4c5734f2e2ec1571e058e4a5c76"
   },
   {
    "id": "inv-diwali-puja",
@@ -1450,7 +1450,7 @@
    "kind": "invite",
    "category": "Office Events",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Festive office Christmas party invitation.",
    "tags": [
     "christmas",
@@ -1461,9 +1461,9 @@
    "occasion": "christmas",
    "w": 300,
    "h": 420,
-   "path": "templates/inv-christmas-party/v2.json",
-   "bytes": 13561,
-   "sha256": "7bec8e9d80e2a6af79bee78eaf48cc1cd2e655782e5d3567742883ea6c5f1ad5"
+   "path": "templates/inv-christmas-party/v3.json",
+   "bytes": 13032,
+   "sha256": "162fd85f4ba327e547e5eeff2f2829a2c675d9d809244c86e1d28b3f5965b3a4"
   },
   {
    "id": "po-diwali-sale",
@@ -1471,7 +1471,7 @@
    "kind": "poster",
    "category": "Promotional Posters",
    "premium": false,
-   "version": 2,
+   "version": 3,
    "description": "Eye-catching Diwali offer poster for shops.",
    "tags": [
     "diwali",
@@ -1483,9 +1483,9 @@
    "occasion": "diwali",
    "w": 300,
    "h": 424,
-   "path": "templates/po-diwali-sale/v2.json",
-   "bytes": 19378,
-   "sha256": "5221b6c083cc087da5b3437748feb89085feadb7307cd416843ebda53e8aa186"
+   "path": "templates/po-diwali-sale/v3.json",
+   "bytes": 18849,
+   "sha256": "207120e4a5f3e1dde2df1c2326110d4891c01481b673a96b026de0be801fa5e0"
   },
   {
    "id": "po-newyear-sale",
