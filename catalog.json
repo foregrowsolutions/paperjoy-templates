@@ -2033,7 +2033,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "The 6 rolls over to 7 with a loading bar. Fun for friends.",
    "tags": [
     "new year",
@@ -2045,9 +2045,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-loading/v1.json",
-   "bytes": 3974,
-   "sha256": "7b424776d1e3879fd17ea060fe5e852e84543f3a1af0e5274b42ddfcf1b657c5"
+   "path": "templates/ny-loading/v2.json",
+   "bytes": 3982,
+   "sha256": "68218f3f744609dd3ce56e37482466153e34f7cbdb5907ec4a63d16d186de716"
   },
   {
    "id": "inv-ny-party",

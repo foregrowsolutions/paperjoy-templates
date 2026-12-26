@@ -507,11 +507,12 @@ NY_PHOTO = card(
 
 NY_LOADING = card(
     solid("#1c1140"),
-    [dot(212 + i * 15, 22 + j * 15, 3, "#ff8a65", .75) for i in range(5) for j in range(3)], dot(4, 372, 120, "#2b1a55"),
-    tx("HAPPY\nNEW YEAR", 24, 34, 186, 92, B, 38, "#ffffff", weight=900, align=LEFT, lh=.96, key="title"),
-    tx("202", 16, 118, 212, 143, B, 122, "#ffffff", weight=900, align=LEFT),
-    tx("6", 199, 54, 84, 143, B, 122, "#46327a", weight=900, align=LEFT),
-    tx("7", 199, 142, 88, 143, B, 122, "#ff8a65", weight=900, align=LEFT),
+    [dot(212 + i * 15, 14 + j * 14, 3, "#ff8a65", .75) for i in range(5) for j in range(3)],
+    tx("HAPPY\nNEW YEAR", 24, 44, 178, 92, B, 38, "#ffffff", weight=900, align=LEFT, lh=.96, key="title"),
+    tx("202", 20, 144, 178, 127, B, 108, "#ffffff", weight=900, align=LEFT),
+    tx("6", 210, 42, 60, 99, B, 84, "#5b45a0", weight=900, align=LEFT),
+    sh(TRI, 224, 135, 18, 12, "#ff8a65", rot=180),
+    tx("7", 204, 144, 74, 127, B, 108, "#ff8a65", weight=900, align=LEFT),
     sh(PILL, 24, 268, 252, 20, None, stroke="#ffffff", sw=1.6), sh(PILL, 28, 272, 226, 12, "#ff8a65"),
     tx("Loading good things…", 24, 291, 160, 18, size=12, color="#ffffff", weight=600, align=LEFT), tx("99%", 216, 291, 60, 18, size=12, color="#ff8a65", weight=800, align=RIGHT),
     tx("Bigger plans. Better naps. Same good people.", 24, 314, 264, 20, size=11.4, color="#cfc4ee", align=LEFT),
@@ -558,7 +559,7 @@ MORE = [
     T("ny-deco", "Art Deco 2027", _c, _f, "Plum, peach and terracotta arches in a classic poster style.", ["new year", "2027", "geometric", "retro", "art deco"], NY_DECO, occasion="new-year"),
     T("ny-photo", "Our 2027", _c, _f, "Giant 2027 with your photo in an instant-photo frame.", ["new year", "2027", "photo", "family"], NY_PHOTO, occasion="new-year"),
     T("ny-midnight", "One Minute to 2027", _c, _f, "Deep red card with a clock about to strike twelve.", ["new year", "2027", "clock", "midnight", "red"], NY_RED, occasion="new-year"),
-    T("ny-loading", "2027 Loading", _c, _f, "The 6 rolls over to 7 with a loading bar. Fun for friends.", ["new year", "2027", "funny", "dark", "neon"], NY_LOADING, occasion="new-year"),
+    T("ny-loading", "2027 Loading", _c, _f, "The 6 rolls over to 7 with a loading bar. Fun for friends.", ["new year", "2027", "funny", "dark", "neon"], NY_LOADING, occasion="new-year", version=2),
     T("inv-ny-party", "New Year's Eve Party", _i, "Festival Announcements", "Midnight-blue party invitation with fireworks over the city.", ["new year", "2027", "party", "31 december", "countdown"], NY_PARTY, occasion="new-year"),
     T("po-ny-business", "New Year Wishes from Your Business", _p, "Festival Announcements", "Square New Year post with your business name.", ["new year", "2027", "business", "status", "social media", "square"], NY_STATUS, occasion="new-year"),
     # shop posters
