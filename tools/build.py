@@ -93,6 +93,27 @@ def same(a, b, key=None):
     return a == b
 
 
+def fit_phone_fonts(templates):
+    """
+    Some phones replace every font with their own wider one, which broke long words in two. tools/phone_fonts.json holds
+    the text sizes and boxes that still fit there. To change one of those designs again, raise its version in that file.
+    """
+    fixes = json.load(open(os.path.join(HERE, "phone_fonts.json"), encoding="utf-8"))
+    for t in templates:
+        fix = fixes.pop(t["id"], None)
+        if not fix:
+            continue
+        assert fix["version"] > t["version"], f"{t['id']}: raise its version in phone_fonts.json above {t['version']}"
+        words = dict(fix["text"])
+        for e in t["design"]["els"]:
+            if e["t"] == "text" and e["text"] in words:
+                e.update(words[e["text"]])
+        missing = set(words) - {e.get("text") for e in t["design"]["els"]}
+        assert not missing, f"{t['id']}: phone_fonts.json names words that are not in the design: {missing}"
+        t["version"] = fix["version"]
+    assert not fixes, f"phone_fonts.json names unknown templates: {list(fixes)}"
+
+
 def main():
     for t in BASE:
         t["occasion"] = BASE_OCCASIONS.get(t["id"])
@@ -103,6 +124,7 @@ def main():
     birthday_pictures.apply(templates)
     festival_pictures.apply(templates)
     templates = templates + SHOP
+    fit_phone_fonts(templates)
     # resumes hold words, not placed pieces: the app lays them out, so the two steps above don't apply
     if PUBLISH_RESUMES:
         from resumes import templates as resume_templates

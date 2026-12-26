@@ -1,0 +1,844 @@
+{
+ "an-gold": {
+  "version": 3,
+  "text": {
+   "To a love that grows more beautiful with every passing year.": {
+    "size": 13.0
+   }
+  }
+ },
+ "an-hearts": {
+  "version": 4,
+  "text": {
+   "Anniversary": {
+    "size": 41.5
+   },
+   "With love, The Sharma Family": {
+    "size": 17.0
+   }
+  }
+ },
+ "bd-balloons": {
+  "version": 5,
+  "text": {
+   "Birthday!": {
+    "size": 45.5
+   }
+  }
+ },
+ "bd-bestie": {
+  "version": 4,
+  "text": {
+   "Partners in crime since forever 💛": {
+    "size": 15.5
+   }
+  }
+ },
+ "bd-big-photo": {
+  "version": 5,
+  "text": {
+   "Happy Birthday": {
+    "size": 35.0
+   }
+  }
+ },
+ "bd-blocks": {
+  "version": 3,
+  "text": {
+   "Rohan, have the best one yet!": {
+    "size": 17.0
+   }
+  }
+ },
+ "bd-confetti": {
+  "version": 5,
+  "text": {
+   "BIRTHDAY": {
+    "size": 42.0,
+    "ls": 3.8
+   },
+   "May your year be as bright as you are!": {
+    "size": 12.0
+   }
+  }
+ },
+ "bd-dino": {
+  "version": 4,
+  "text": {
+   "It's your birthday!": {
+    "size": 25.5
+   },
+   "ROAR!": {
+    "size": 45.0,
+    "ls": 3.5
+   }
+  }
+ },
+ "bd-elegant": {
+  "version": 4,
+  "text": {
+   "Happy Birthday": {
+    "x": 8,
+    "w": 284,
+    "size": 29.5
+   },
+   "Here's to another year of laughter, love and wonderful memories.": {
+    "size": 12.5
+   }
+  }
+ },
+ "bd-golden-50": {
+  "version": 4,
+  "text": {
+   "Happy Birthday": {
+    "x": 8,
+    "w": 284,
+    "size": 33.5
+   }
+  }
+ },
+ "bd-soft-leaves": {
+  "version": 4,
+  "text": {
+   "Happy": {
+    "size": 47.5
+   },
+   "Birthday": {
+    "size": 56.5
+   }
+  }
+ },
+ "bd-unicorn": {
+  "version": 4,
+  "text": {
+   "Happy Birthday": {
+    "x": 8,
+    "w": 284,
+    "size": 34.0
+   },
+   "Little Princess!": {
+    "size": 27.5
+   }
+  }
+ },
+ "cg-win": {
+  "version": 3,
+  "text": {
+   "Congratulations!": {
+    "x": 8,
+    "w": 284,
+    "size": 33.5
+   }
+  }
+ },
+ "fs-bhai-dooj": {
+  "version": 6,
+  "text": {
+   "For the brother who is always there for me.": {
+    "size": 11.5
+   }
+  }
+ },
+ "fs-childrens-day": {
+  "version": 4,
+  "text": {
+   "Children's Day": {
+    "x": 8,
+    "w": 284,
+    "size": 37.0
+   }
+  }
+ },
+ "fs-christmas": {
+  "version": 5,
+  "text": {
+   "Merry Christmas": {
+    "x": 8,
+    "w": 284,
+    "size": 33.0
+   },
+   "Wishing you warmth, joy and wonderful moments with the people you love.": {
+    "size": 11.5
+   }
+  }
+ },
+ "fs-christmas-photo": {
+  "version": 4,
+  "text": {
+   "Season's Greetings": {
+    "x": 8,
+    "w": 284,
+    "size": 29.0
+   }
+  }
+ },
+ "fs-diwali": {
+  "version": 5,
+  "text": {
+   "Happy Diwali": {
+    "x": 8,
+    "w": 284,
+    "size": 42.5
+   },
+   "May the festival of lights fill your home with joy, peace and prosperity.": {
+    "size": 12.0
+   }
+  }
+ },
+ "fs-diwali-gold": {
+  "version": 4,
+  "text": {
+   "Shubh Deepavali": {
+    "x": 8,
+    "w": 284,
+    "size": 33.0
+   }
+  }
+ },
+ "fs-dussehra": {
+  "version": 4,
+  "text": {
+   "Happy Dussehra": {
+    "x": 8,
+    "w": 284,
+    "size": 33.5
+   }
+  }
+ },
+ "fs-eid": {
+  "version": 4,
+  "text": {
+   "Eid Mubarak": {
+    "size": 31.5
+   }
+  }
+ },
+ "fs-eid-adha": {
+  "version": 4,
+  "text": {
+   "Eid al-Adha": {
+    "size": 44.5
+   },
+   "May Allah accept your sacrifices and bless your home with joy and peace.": {
+    "size": 12.0
+   }
+  }
+ },
+ "fs-fathers-day": {
+  "version": 5,
+  "text": {
+   "Father's Day": {
+    "size": 42.0
+   },
+   "To my first hero and forever friend.": {
+    "size": 13.0
+   }
+  }
+ },
+ "fs-ganesh": {
+  "version": 4,
+  "text": {
+   "Ganpati Bappa Morya!": {
+    "x": 8,
+    "w": 284,
+    "size": 24.5
+   },
+   "Happy Ganesh Chaturthi": {
+    "x": 8,
+    "w": 284,
+    "size": 18.5,
+    "ls": 1.9
+   },
+   "May Lord Ganesha remove all obstacles and bless you with wisdom and success.": {
+    "size": 11.0
+   }
+  }
+ },
+ "fs-independence": {
+  "version": 5,
+  "text": {
+   "INDEPENDENCE DAY": {
+    "x": 8,
+    "w": 284,
+    "size": 24.5,
+    "ls": 0.9
+   }
+  }
+ },
+ "fs-janmashtami": {
+  "version": 5,
+  "text": {
+   "Janmashtami": {
+    "x": 8,
+    "w": 284,
+    "size": 42.0
+   }
+  }
+ },
+ "fs-karwa-chauth": {
+  "version": 5,
+  "text": {
+   "Karwa Chauth": {
+    "x": 8,
+    "w": 284,
+    "size": 39.5
+   }
+  }
+ },
+ "fs-lohri": {
+  "version": 4,
+  "text": {
+   "Happy Lohri": {
+    "x": 8,
+    "w": 284,
+    "size": 46.0
+   }
+  }
+ },
+ "fs-mothers-day": {
+  "version": 5,
+  "text": {
+   "Mother's Day": {
+    "x": 8,
+    "w": 284,
+    "size": 38.0
+   }
+  }
+ },
+ "fs-newyear": {
+  "version": 4,
+  "text": {
+   "New Year": {
+    "size": 46.5
+   }
+  }
+ },
+ "fs-onam": {
+  "version": 5,
+  "text": {
+   "Happy Onam": {
+    "x": 8,
+    "w": 284,
+    "size": 42.5
+   }
+  }
+ },
+ "fs-rakhi": {
+  "version": 5,
+  "text": {
+   "Raksha Bandhan": {
+    "x": 8,
+    "w": 284,
+    "size": 33.0
+   },
+   "A thread of love, a promise for life.": {
+    "size": 15.0
+   }
+  }
+ },
+ "fs-teachers-day": {
+  "version": 4,
+  "text": {
+   "Teachers' Day": {
+    "size": 37.0
+   }
+  }
+ },
+ "inv-anniv-dinner": {
+  "version": 3,
+  "text": {
+   "Anniversary Dinner": {
+    "x": 8,
+    "w": 284,
+    "size": 29.0
+   },
+   "CELEBRATING 10 YEARS OF TOGETHERNESS": {
+    "size": 8.0,
+    "ls": 1.8
+   }
+  }
+ },
+ "inv-baby-shower": {
+  "version": 4,
+  "text": {
+   "Baby Shower": {
+    "x": 8,
+    "w": 284,
+    "size": 36.5
+   }
+  }
+ },
+ "inv-christmas-party": {
+  "version": 5,
+  "text": {
+   "Christmas Party": {
+    "x": 8,
+    "w": 284,
+    "size": 34.5
+   }
+  }
+ },
+ "inv-engage": {
+  "version": 4,
+  "text": {
+   "Sneha  ♥  Rohan": {
+    "x": 8,
+    "w": 284,
+    "size": 33.0
+   }
+  }
+ },
+ "inv-garba": {
+  "version": 5,
+  "text": {
+   "Garba Night": {
+    "x": 8,
+    "w": 284,
+    "size": 46.0
+   }
+  }
+ },
+ "inv-haldi": {
+  "version": 2,
+  "text": {
+   "& MEHENDI": {
+    "x": 8,
+    "w": 284
+   },
+   "Wear yellow · Lunch will be served": {
+    "size": 10.5
+   }
+  }
+ },
+ "inv-haveli": {
+  "version": 2,
+  "text": {
+   "Ishita & Kabir": {
+    "size": 38.5
+   }
+  }
+ },
+ "inv-holi-party": {
+  "version": 6,
+  "text": {
+   "HOLI PARTY": {
+    "size": 38.5,
+    "ls": 1.8
+   },
+   "Wear white · Bring your smile!": {
+    "size": 13.5
+   }
+  }
+ },
+ "inv-housewarming": {
+  "version": 3,
+  "text": {
+   "Griha Pravesh": {
+    "x": 8,
+    "w": 284,
+    "size": 38.0
+   },
+   "We are moving into our new home and would love you to bless it with us.": {
+    "size": 11.5
+   }
+  }
+ },
+ "inv-naming": {
+  "version": 3,
+  "text": {
+   "Namkaran Sanskar": {
+    "x": 8,
+    "w": 284,
+    "size": 30.0
+   }
+  }
+ },
+ "inv-ny-party": {
+  "version": 4,
+  "text": {
+   "New Year's Eve Party": {
+    "x": 8,
+    "w": 284,
+    "size": 24.5
+   },
+   "2027": {
+    "size": 83.0,
+    "ls": 2.7
+   }
+  }
+ },
+ "inv-opening": {
+  "version": 3,
+  "text": {
+   "GRAND": {
+    "size": 54.5,
+    "ls": 7.8
+   }
+  }
+ },
+ "inv-retirement": {
+  "version": 3,
+  "text": {
+   "Happy Retirement": {
+    "x": 8,
+    "w": 284,
+    "size": 30.5
+   },
+   "Wednesday, 31 March 2027": {
+    "size": 15.5
+   }
+  }
+ },
+ "inv-silver-jubilee": {
+  "version": 3,
+  "text": {
+   "Silver Jubilee": {
+    "x": 8,
+    "w": 284,
+    "size": 37.0
+   }
+  }
+ },
+ "inv-townhall": {
+  "version": 4,
+  "text": {
+   "TOWN HALL": {
+    "size": 18.5,
+    "ls": 0.8
+   }
+  }
+ },
+ "inv-wedding": {
+  "version": 4,
+  "text": {
+   "Priya & Arjun": {
+    "x": 8,
+    "w": 284,
+    "size": 37.5
+   }
+  }
+ },
+ "ny-deco": {
+  "version": 4,
+  "text": {
+   "New Year": {
+    "size": 34.5
+   }
+  }
+ },
+ "ny-emerald": {
+  "version": 4,
+  "text": {
+   "May the year ahead bring you peace, good health and quiet joy.": {
+    "size": 12.0
+   },
+   "— The Kapoor Family": {
+    "size": 18.5
+   }
+  }
+ },
+ "ny-fairy-lights": {
+  "version": 3,
+  "text": {
+   "Happy New Year": {
+    "size": 32.0
+   }
+  }
+ },
+ "ny-loading": {
+  "version": 5,
+  "text": {
+   "Happy New Year": {
+    "x": 8,
+    "w": 284,
+    "size": 31.5
+   },
+   "2027": {
+    "size": 77.5,
+    "ls": 2.6
+   },
+   "Bigger plans. Better naps. Same good people.": {
+    "size": 11.0
+   }
+  }
+ },
+ "ny-midnight": {
+  "version": 3,
+  "text": {
+   "HAPPY NEW YEAR": {
+    "x": 8,
+    "w": 284
+   }
+  }
+ },
+ "ny-photo": {
+  "version": 4,
+  "text": {
+   "Happy New Year": {
+    "x": 8,
+    "w": 284,
+    "size": 29.5
+   }
+  }
+ },
+ "ny-rangoli": {
+  "version": 4,
+  "text": {
+   "HAPPY NEW YEAR": {
+    "size": 19.0,
+    "ls": 4.7
+   }
+  }
+ },
+ "ny-sunrise": {
+  "version": 4,
+  "text": {
+   "Happy New Year": {
+    "x": 8,
+    "w": 284,
+    "size": 31.5
+   }
+  }
+ },
+ "po-cafe": {
+  "version": 2,
+  "text": {
+   "COLD COFFEE": {
+    "size": 37.0
+   },
+   "90000 12345": {
+    "size": 12.0
+   }
+  }
+ },
+ "po-chai": {
+  "version": 2,
+  "text": {
+   "CHAI": {
+    "size": 81.0,
+    "ls": 6.6
+   }
+  }
+ },
+ "po-coaching": {
+  "version": 3,
+  "text": {
+   "STUDY\nSMART.": {
+    "size": 56.5
+   },
+   "SCORE\nHIGH.": {
+    "size": 52.5
+   }
+  }
+ },
+ "po-coming-soon": {
+  "version": 2,
+  "text": {
+   "COMING": {
+    "size": 39.5,
+    "ls": 1.3
+   },
+   "SOON": {
+    "x": 8,
+    "w": 284
+   },
+   "Fresh Bites Café": {
+    "size": 24.5
+   },
+   "Opening Friday, 15 January 2027": {
+    "size": 11.5
+   }
+  }
+ },
+ "po-diwali-sale": {
+  "version": 5,
+  "text": {
+   "Dhamaka Sale": {
+    "x": 8,
+    "w": 284,
+    "size": 38.5
+   },
+   "DIWALI": {
+    "size": 43.0,
+    "ls": 7.5
+   },
+   "50%": {
+    "size": 46.0
+   }
+  }
+ },
+ "po-eid-wishes": {
+  "version": 4,
+  "text": {
+   "Eid Mubarak": {
+    "size": 30.5
+   }
+  }
+ },
+ "po-ganesh-status": {
+  "version": 5,
+  "text": {
+   "Ganpati Bappa Morya!": {
+    "x": 8,
+    "w": 284,
+    "size": 24.5
+   },
+   "Happy Ganesh Chaturthi": {
+    "x": 8,
+    "w": 284
+   }
+  }
+ },
+ "po-grand-opening": {
+  "version": 3,
+  "text": {
+   "OPENING": {
+    "size": 40.5,
+    "ls": 7.8
+   },
+   "Fresh Bites Café": {
+    "x": 8,
+    "w": 284,
+    "size": 33.0
+   },
+   "From 11:00 AM · Free cookie for everyone!": {
+    "size": 10.5
+   }
+  }
+ },
+ "po-hiring": {
+  "version": 3,
+  "text": {
+   "WE'RE\nHIRING": {
+    "size": 68.0
+   }
+  }
+ },
+ "po-holi": {
+  "version": 5,
+  "text": {
+   "Saturday, 13 March 2027 · 9 AM": {
+    "size": 12.0
+   },
+   "Organic colours · Music · Snacks": {
+    "size": 13.0
+   }
+  }
+ },
+ "po-independence": {
+  "version": 4,
+  "text": {
+   "INDEPENDENCE DAY": {
+    "x": 8,
+    "w": 284,
+    "size": 24.5,
+    "ls": 0.9
+   },
+   "Flag hoisting · Cultural programme · Sweets": {
+    "size": 10.5
+   },
+   "Sunday, 15 August 2027": {
+    "size": 15.0
+   }
+  }
+ },
+ "po-meeting": {
+  "version": 4,
+  "text": {
+   "NOTICE": {
+    "size": 37.5,
+    "ls": 7.5
+   },
+   "All members are requested to attend the Annual General Meeting of the society.": {
+    "size": 12.0
+   }
+  }
+ },
+ "po-newyear-sale": {
+  "version": 5,
+  "text": {
+   "NEW YEAR": {
+    "size": 35.0,
+    "ls": 5.8
+   },
+   "Mega Sale": {
+    "size": 43
+   },
+   "FLAT 30% OFF": {
+    "size": 22.0,
+    "ls": 0.8
+   }
+  }
+ },
+ "po-notice": {
+  "version": 4,
+  "text": {
+   "Tuesday, 26 January 2027": {
+    "size": 14.5
+   }
+  }
+ },
+ "po-ny-business": {
+  "version": 3,
+  "text": {
+   "2027": {
+    "size": 95.0,
+    "ls": 1.8
+   },
+   "Thank you for your trust in 2026. Here's to growing together.": {
+    "size": 11.0
+   }
+  }
+ },
+ "po-sale": {
+  "version": 4,
+  "text": {
+   "MEGA": {
+    "size": 75.5,
+    "ls": 3.9
+   },
+   "UP TO 50% OFF": {
+    "x": 8,
+    "w": 284,
+    "size": 22.0,
+    "ls": 1.7
+   },
+   "Sharma Fashion House": {
+    "size": 20.5
+   }
+  }
+ },
+ "po-salon": {
+  "version": 2,
+  "text": {
+   "20% OFF": {
+    "size": 22.5
+   }
+  }
+ },
+ "po-to-let": {
+  "version": 2,
+  "text": {
+   "TO LET": {
+    "size": 72.0,
+    "ls": 0.9
+   },
+   "Shanti Nagar, near Metro, Jaipur": {
+    "size": 10.5
+   },
+   "90000 12345": {
+    "size": 11.0
+   }
+  }
+ },
+ "ty-bloom": {
+  "version": 3,
+  "text": {
+   "for being so wonderful": {
+    "x": 8,
+    "w": 284,
+    "size": 21.0
+   }
+  }
+ }
+}

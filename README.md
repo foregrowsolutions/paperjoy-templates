@@ -40,7 +40,7 @@ Design sizes, in units:
 
 Put the picture (webp, png or jpg) in `tools/pictures/` and place it with `pic("file.webp", x, y, w, h)`. The build publishes it in `pictures/`, and the app downloads it together with the template.
 
-- The birthday designs with pictures are in `tools/birthday_pictures.py`, the festival and New Year designs in `tools/festival_pictures.py`, new shop posters in `tools/shop_posters.py`. Their pictures are our own 3D renders, made with the programs in `tools/art/`.
+- The birthday designs with pictures are in `tools/birthday_pictures.py`, the festival and New Year designs in `tools/festival_pictures.py`, new shop posters in `tools/shop_posters.py`. Text sizes that also fit phones with their own wider font are in `tools/phone_fonts.json`. Their pictures are our own 3D renders, made with the programs in `tools/art/`.
 - The people on the resume templates are made-up 3D characters (`tools/art/people_scenes.inc`, pictures named after the resume). They need Paperjoy 0.4.0; older versions show a simple drawing instead.
 - A full card looks sharp at 1200 x 1500 pixels. All pictures of one template together can be at most 900 KB; WebP is the smallest.
 - Only add pictures we made or are allowed to share. This repository is public.
