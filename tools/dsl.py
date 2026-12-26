@@ -59,7 +59,8 @@ def _id():
 
 
 def _num(v):
-    v = float(v)
+    # the first rounding removes tiny differences between computers (sin and cos on a Mac and on GitHub)
+    v = round(float(v), 9)
     return int(v) if v.is_integer() else round(v, 3)
 
 

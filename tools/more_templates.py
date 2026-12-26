@@ -43,7 +43,8 @@ def dot(cx, cy, d, col, op=1, stroke=None, sw=2):
 def seg(x1, y1, x2, y2, w, col, op=1):
     """A straight line of width w between two points."""
     ln = math.hypot(x2 - x1, y2 - y1)
-    a = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    # rounded first: a level line pointing left is 180 on one computer and -180 on another
+    a = math.degrees(math.atan2(round(y2 - y1, 9) + 0.0, round(x2 - x1, 9)))
     return sh(RECT, (x1 + x2) / 2 - ln / 2, (y1 + y2) / 2 - w / 2, ln, w, col, op=op, r=w / 2, rot=round(a, 1))
 
 
