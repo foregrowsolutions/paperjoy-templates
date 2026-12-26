@@ -29,6 +29,7 @@ import dsl  # noqa: E402
 import text_fit  # noqa: E402
 import redesign  # noqa: E402
 from more_templates import MORE  # noqa: E402
+import birthday_pictures  # noqa: E402
 
 # Resumes need app version with the resume editor (26 December 2026); older versions skip them. False hides them from the catalogue.
 PUBLISH_RESUMES = True
@@ -96,6 +97,7 @@ def main():
     text_fit.apply(templates)
     redesign.apply(templates)
     templates = templates + MORE
+    birthday_pictures.apply(templates)
     # resumes hold words, not placed pieces: the app lays them out, so the two steps above don't apply
     if PUBLISH_RESUMES:
         from resumes import templates as resume_templates

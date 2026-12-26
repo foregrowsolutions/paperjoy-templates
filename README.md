@@ -40,6 +40,7 @@ Design sizes, in units:
 
 Put the picture (webp, png or jpg) in `tools/pictures/` and place it with `pic("file.webp", x, y, w, h)`. The build publishes it in `pictures/`, and the app downloads it together with the template.
 
+- The birthday designs with pictures are in `tools/birthday_pictures.py`. Their pictures are our own 3D renders, made with the programs in `tools/art/`.
 - A full card looks sharp at 1200 x 1500 pixels. All pictures of one template together can be at most 900 KB; WebP is the smallest.
 - Only add pictures we made or are allowed to share. This repository is public.
 - Pictures need Paperjoy 0.3.0 or later. Older versions ask for an app update when someone opens such a template.

@@ -370,19 +370,22 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 3,
-   "description": "Bright balloon birthday card with a photo frame and editable greeting.",
+   "version": 4,
+   "description": "Glossy 3D balloons, bunting, a gift and a cupcake around your photo.",
    "tags": [
     "birthday",
     "kids",
-    "balloons"
+    "balloons",
+    "photo",
+    "gift"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-balloons/v3.json",
-   "bytes": 9718,
-   "sha256": "956c61ca69246981f90acff8200a053551e9e0bbd52fde89521204dc7836b891"
+   "path": "templates/bd-balloons/v4.json",
+   "bytes": 1655,
+   "sha256": "4d66c0fc881d0836d88b7a16c353a8176d002919f5efcb749e5ec45a6fd8f690",
+   "pics": 202420
   },
   {
    "id": "bd-confetti",
@@ -390,19 +393,22 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 3,
-   "description": "Bold night-sky birthday card with confetti and a personal note.",
+   "version": 4,
+   "description": "A candle-lit 3D cake, party poppers and foil stars on a night-blue card.",
    "tags": [
     "birthday",
     "confetti",
-    "dark"
+    "dark",
+    "cake",
+    "party"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-confetti/v3.json",
-   "bytes": 8137,
-   "sha256": "f9bdde5f9749a951897c3229564273b9fc6719802644f4cc2eca1a4bd90934a7"
+   "path": "templates/bd-confetti/v4.json",
+   "bytes": 1443,
+   "sha256": "8777e9138f61af36bd01911ec53118f69393b886245505e0e03fc83eaeeb7496",
+   "pics": 315546
   },
   {
    "id": "an-hearts",
@@ -546,19 +552,22 @@
    "kind": "invite",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Colourful kids birthday party invitation with a photo.",
+   "version": 3,
+   "description": "Balloons, a cupcake, a lollipop and a gift around your child's photo.",
    "tags": [
     "birthday",
     "kids",
-    "party"
+    "party",
+    "balloons",
+    "sweets"
    ],
    "occasion": null,
    "w": 300,
    "h": 420,
-   "path": "templates/inv-kids/v2.json",
-   "bytes": 9651,
-   "sha256": "3872f2aa4cf2bf7a82f41c190a9e3a3289d134b4045c18714b47d0615d47a1e1"
+   "path": "templates/inv-kids/v3.json",
+   "bytes": 2593,
+   "sha256": "104496c595aab15ed886ad6d7688d1a980742a1205aa79a66cf14df58b5b7d3c",
+   "pics": 201944
   },
   {
    "id": "inv-opening",
@@ -1261,20 +1270,22 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Fun dinosaur birthday card for little ones, with a photo spot.",
+   "version": 3,
+   "description": "Two friendly 3D dinosaurs in party hats, with a photo spot.",
    "tags": [
     "birthday",
     "kids",
     "dinosaur",
-    "boy"
+    "boy",
+    "3d"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-dino/v2.json",
-   "bytes": 5003,
-   "sha256": "4c0335ab8e0b277ba0218b50981c8b991487e31fe9733391eb3a092519983779"
+   "path": "templates/bd-dino/v3.json",
+   "bytes": 1075,
+   "sha256": "733d4f2f05e8377572e8251ee8f824e6acb4a05186ae8cccad91d4be876c7aa7",
+   "pics": 193558
   },
   {
    "id": "bd-elegant",
@@ -1282,20 +1293,23 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Classy black and gold birthday card for grown-ups.",
+   "version": 3,
+   "description": "Clinking champagne glasses with black and gold balloons, for grown-ups.",
    "tags": [
     "birthday",
     "elegant",
     "gold",
-    "adult"
+    "adult",
+    "champagne",
+    "balloons"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-elegant/v2.json",
-   "bytes": 6763,
-   "sha256": "299392b3d19abe5cfc45f448a94ce0e639cc4376781d07a9043eebb197257a91"
+   "path": "templates/bd-elegant/v3.json",
+   "bytes": 1752,
+   "sha256": "0fb1f4df01764eb66946edea1f1e9967eed051bd62907e285756141d53051773",
+   "pics": 299870
   },
   {
    "id": "inv-housewarming",
@@ -1729,21 +1743,25 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Magical pastel unicorn birthday card for little girls, with a round photo.",
+   "version": 3,
+   "description": "A sweet 3D unicorn, a rainbow and a golden crown on your photo.",
    "tags": [
     "birthday",
     "kids",
     "unicorn",
     "girl",
-    "pastel"
+    "pastel",
+    "rainbow",
+    "crown",
+    "3d"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-unicorn/v2.json",
-   "bytes": 5605,
-   "sha256": "655713fe5e403d01716db131fc2dd40cfcc9af2ef881b15363f2d447096e98cf"
+   "path": "templates/bd-unicorn/v3.json",
+   "bytes": 1358,
+   "sha256": "1af1654a472981002d544604ef5b6f0919e87a6fc50663845d31dc4be6b9ba0e",
+   "pics": 203026
   },
   {
    "id": "bd-golden-50",
@@ -1751,21 +1769,24 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Elegant black and gold card for a 50th (or any milestone) birthday.",
+   "version": 3,
+   "description": "A golden laurel wreath around the big number, with black and gold balloons. Change 50 to any age.",
    "tags": [
     "birthday",
     "50th",
     "milestone",
     "gold",
-    "elegant"
+    "elegant",
+    "balloons",
+    "laurel"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-golden-50/v2.json",
-   "bytes": 10823,
-   "sha256": "2f488986a084f2a0cab2654f4e8919b85465d522aebd407b167a4e5b0934afb7"
+   "path": "templates/bd-golden-50/v3.json",
+   "bytes": 1498,
+   "sha256": "ea1deebe70e1ffdf92310101e2dc935f9fc6d8a34ae8a0f3892418dad158af46",
+   "pics": 345354
   },
   {
    "id": "bd-bestie",
@@ -1773,21 +1794,24 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Fun, bright birthday card for your best friend, with a photo of you two.",
+   "version": 3,
+   "description": "Shiny foil hearts, cupcakes and donuts around a photo of you two.",
    "tags": [
     "birthday",
     "friend",
     "bestie",
     "photo",
-    "fun"
+    "fun",
+    "hearts",
+    "donuts"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-bestie/v2.json",
-   "bytes": 2198,
-   "sha256": "4141b1c101cb2c25991af6ed8807b4e546e4071804e00409a049af57f9bc4c0b"
+   "path": "templates/bd-bestie/v3.json",
+   "bytes": 1469,
+   "sha256": "7eae6fdcd5f7901f9ce1102c02234af6988fa95092a04e9aa87c9a78c73bcb94",
+   "pics": 252344
   },
   {
    "id": "inv-silver-jubilee",
@@ -2349,21 +2373,24 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 1,
-   "description": "Happy Birthday in bright letter blocks.",
+   "version": 2,
+   "description": "Happy Birthday on shiny wooden toy blocks, with a balloon.",
    "tags": [
     "birthday",
     "colourful",
     "bold",
     "letters",
-    "fun"
+    "fun",
+    "blocks",
+    "toys"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-blocks/v1.json",
-   "bytes": 5722,
-   "sha256": "aef884f4bc393c6339c2ca38896407e125b13f2c91bf6bfa261949207b4a3f9f"
+   "path": "templates/bd-blocks/v2.json",
+   "bytes": 3401,
+   "sha256": "028c811800d686734fcc9ee42f3f4ee305a67f1891ad5ca466df69d0f12be8ab",
+   "pics": 119044
   },
   {
    "id": "rs-clear-line",
