@@ -1880,7 +1880,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Big colourful 2027 with a rangoli for the zero.",
    "tags": [
     "new year",
@@ -1892,9 +1892,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-rangoli/v1.json",
-   "bytes": 23936,
-   "sha256": "09542d550c5e5b65086aa5bf6e3bc3e3cf5adeeed45f2144df3e5bc40e500055"
+   "path": "templates/ny-rangoli/v2.json",
+   "bytes": 23917,
+   "sha256": "b4175d3f3159aad2419934c2b57fe2cc2962d111a673c539319734e3df141de1"
   },
   {
    "id": "ny-sunrise",
@@ -1902,7 +1902,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "The sun rises out of the sea as the zero of 2027.",
    "tags": [
     "new year",
@@ -1914,9 +1914,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-sunrise/v1.json",
-   "bytes": 5182,
-   "sha256": "a103aaf0b82c209ab8043547943ef67dcf22af750594f4a1a41cf41810cf9a0e"
+   "path": "templates/ny-sunrise/v2.json",
+   "bytes": 5170,
+   "sha256": "35cfc1dfe3d00f0d8338fa1648d8882ed1dbb88102457ea47272813f2ad7a5c5"
   },
   {
    "id": "ny-emerald",
@@ -1924,7 +1924,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Deep green card with gold lettering and golden leaves.",
    "tags": [
     "new year",
@@ -1936,9 +1936,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-emerald/v1.json",
-   "bytes": 8434,
-   "sha256": "0f9c8bb0ba30f254b5ea339f604e0922a944e57fdcf6dc21c8a4e69c3bdb5187"
+   "path": "templates/ny-emerald/v2.json",
+   "bytes": 8302,
+   "sha256": "469b451f357bb2adebd65203325e93b9878dd4ba1937400807311242c28258fd"
   },
   {
    "id": "ny-fairy-lights",
@@ -1968,7 +1968,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Plum, peach and terracotta arches in a classic poster style.",
    "tags": [
     "new year",
@@ -1980,9 +1980,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-deco/v1.json",
+   "path": "templates/ny-deco/v2.json",
    "bytes": 4478,
-   "sha256": "2c6e23e472daca36cc1b553bd0f21d778d3eb763c7e4ae86edbc4febd5955e43"
+   "sha256": "7c992b5ed64313404e9a9206a2b99dca40e5e1cabfce0913905f2359374bb68b"
   },
   {
    "id": "ny-photo",
@@ -1990,7 +1990,7 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Giant 2027 with your photo in an instant-photo frame.",
    "tags": [
     "new year",
@@ -2001,9 +2001,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-photo/v1.json",
-   "bytes": 3212,
-   "sha256": "227fc05f416e7bedac1bbc125fd6affdba40d79cd9be46d41b21c9ad9d811fdf"
+   "path": "templates/ny-photo/v2.json",
+   "bytes": 3213,
+   "sha256": "59fdc439baedcd3c58c74560e57e718a2a209bd4c84b1c21d2ca70d971cf4d19"
   },
   {
    "id": "ny-midnight",
@@ -2033,21 +2033,21 @@
    "kind": "card",
    "category": "Festivals",
    "premium": false,
-   "version": 2,
-   "description": "The 6 rolls over to 7 with a loading bar. Fun for friends.",
+   "version": 3,
+   "description": "A cheerful pop-up window with 2027 almost loaded. Fun for friends.",
    "tags": [
     "new year",
     "2027",
     "funny",
-    "dark",
-    "neon"
+    "colourful",
+    "app"
    ],
    "occasion": "new-year",
    "w": 300,
    "h": 375,
-   "path": "templates/ny-loading/v2.json",
-   "bytes": 3982,
-   "sha256": "68218f3f744609dd3ce56e37482466153e34f7cbdb5907ec4a63d16d186de716"
+   "path": "templates/ny-loading/v3.json",
+   "bytes": 5746,
+   "sha256": "3b7b8361efae1d49f9ed91f7686d2b8f50d5a0e0ab7850ef72f594458249b66d"
   },
   {
    "id": "inv-ny-party",
@@ -2055,7 +2055,7 @@
    "kind": "invite",
    "category": "Festival Announcements",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Midnight-blue party invitation with fireworks over the city.",
    "tags": [
     "new year",
@@ -2067,9 +2067,9 @@
    "occasion": "new-year",
    "w": 300,
    "h": 420,
-   "path": "templates/inv-ny-party/v1.json",
-   "bytes": 32388,
-   "sha256": "e56677470bcf95e880cd65bb897fea1f728609abfae63741db43446f49a34dd1"
+   "path": "templates/inv-ny-party/v2.json",
+   "bytes": 32478,
+   "sha256": "c90b86adc921f6e81ffa04c6554fe270b9e0418953c6866c72817df01cf8a2d8"
   },
   {
    "id": "po-ny-business",
@@ -2168,7 +2168,7 @@
    "kind": "poster",
    "category": "Promotional Posters",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Strong black and red poster for coaching classes and tuition.",
    "tags": [
     "coaching",
@@ -2180,9 +2180,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-coaching/v1.json",
+   "path": "templates/po-coaching/v2.json",
    "bytes": 3522,
-   "sha256": "50909f2bca6b0a74cea8da3033e6f1f9517601f57ace74e2a88c0fb40a3cccb5"
+   "sha256": "d3e232d336aca497cd89f6b04e0750ff7963f7a43561fe9cc75f75c754aee755"
   },
   {
    "id": "po-hiring",
@@ -2190,7 +2190,7 @@
    "kind": "poster",
    "category": "Office Events",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "An empty chair waits for your next team member.",
    "tags": [
     "hiring",
@@ -2202,9 +2202,9 @@
    "occasion": null,
    "w": 300,
    "h": 424,
-   "path": "templates/po-hiring/v1.json",
+   "path": "templates/po-hiring/v2.json",
    "bytes": 3871,
-   "sha256": "33313b07f67429efbd9dc392d3d76339d7cba1c5a753809a263056fead2e2c83"
+   "sha256": "77dd58219b27167485ae6c524dd6c4bbb15c9bfded90775941d5a9078fc5e653"
   },
   {
    "id": "po-to-let",
@@ -2235,7 +2235,7 @@
    "kind": "invite",
    "category": "Wedding",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Ivory palace arch on maroon with hanging flowers.",
    "tags": [
     "wedding",
@@ -2247,9 +2247,9 @@
    "occasion": null,
    "w": 300,
    "h": 420,
-   "path": "templates/inv-palace/v1.json",
-   "bytes": 36368,
-   "sha256": "13de018bcf1f58e0f0a7466be2fe867088de4ec41256c6b908eab60780d5c611"
+   "path": "templates/inv-palace/v2.json",
+   "bytes": 36365,
+   "sha256": "92a813554d24584dee8404417c288b729df7aa63b47f17db88e74724bfb987cc"
   },
   {
    "id": "inv-haveli",
@@ -2301,7 +2301,7 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Your photo in front of giant birthday letters.",
    "tags": [
     "birthday",
@@ -2312,9 +2312,9 @@
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-big-photo/v1.json",
-   "bytes": 2163,
-   "sha256": "a46c94c9dbd847e6adb96a8a2ef4ac95d9625df0936f246378269e4165150815"
+   "path": "templates/bd-big-photo/v2.json",
+   "bytes": 2165,
+   "sha256": "36d58deaa4dca1bd4c7b0a6ba5a584e91f9c62feacec58df56735f8990c26cd9"
   },
   {
    "id": "bd-soft-leaves",
@@ -2322,7 +2322,7 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 1,
+   "version": 2,
    "description": "Handwritten wishes on warm beige with leafy branches.",
    "tags": [
     "birthday",
@@ -2334,9 +2334,9 @@
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-soft-leaves/v1.json",
+   "path": "templates/bd-soft-leaves/v2.json",
    "bytes": 12575,
-   "sha256": "f8d43bfcfb019b70a8259c21e5f13221a878a6bf7e5ce0251f7a58a2d47df1fe"
+   "sha256": "af7bc943e95413cd416b2213813a72e8b815559a73399594fdbbbe77abda1a54"
   },
   {
    "id": "bd-blocks",
