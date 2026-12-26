@@ -26,11 +26,15 @@ from new_templates import NEW  # noqa: E402
 from occasions import OCCASIONS  # noqa: E402
 import text_fit  # noqa: E402
 import redesign  # noqa: E402
+from more_templates import MORE  # noqa: E402
+
+# Resumes need the app version that can lay them out. Turn this on once that version is on the phones.
+PUBLISH_RESUMES = False
 
 # occasions for the templates that came from the app
 BASE_OCCASIONS = {"fs-diwali": "diwali"}
 
-KINDS = {"Card", "Invite", "Poster", "Letterhead"}
+KINDS = {"Card", "Invite", "Poster", "Letterhead", "Resume"}
 EL_TYPES = {"text", "sticker", "shape", "image"}
 FONTS = {"Modern", "Elegant", "Script", "Handwritten", "Display"}
 SHAPES = {"Rect", "Circle", "Pill", "Triangle", "Star", "Line"}
@@ -42,6 +46,9 @@ def check(t, occasion_ids):
     assert t["occasion"] is None or t["occasion"] in occasion_ids, f"{where}: unknown occasion {t['occasion']}"
     if t["kind"] == "Letterhead":
         assert t["letterhead"], f"{where}: letterhead missing"
+        return
+    if t["kind"] == "Resume":
+        assert t["resume"] and t["resume"]["sections"], f"{where}: resume missing"
         return
     d = t["design"]
     assert d and d["w"] > 0 and d["h"] > 0, f"{where}: design missing"
@@ -62,6 +69,11 @@ def main():
     templates = BASE + NEW
     text_fit.apply(templates)
     redesign.apply(templates)
+    templates = templates + MORE
+    # resumes hold words, not placed pieces: the app lays them out, so the two steps above don't apply
+    if PUBLISH_RESUMES:
+        from resumes import templates as resume_templates
+        templates = templates + resume_templates()
     ids = [t["id"] for t in templates]
     dup = {i for i in ids if ids.count(i) > 1}
     assert not dup, f"repeated template ids: {dup}"
@@ -77,6 +89,8 @@ def main():
         body = {"format": "paperjoy-template", "v": 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
         if t["kind"] == "Letterhead":
             body["letterhead"] = t["letterhead"]
+        elif t["kind"] == "Resume":
+            body["resume"] = t["resume"]
         else:
             body["design"] = t["design"]
         data = json.dumps(body, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -91,10 +105,11 @@ def main():
         else:
             open(path, "wb").write(data)
         d = t["design"]
+        size = (d["w"], d["h"]) if d else (794, 1123) if t["kind"] == "Resume" else (420, 594)
         entries.append({
             "id": t["id"], "title": t["title"], "kind": t["kind"].lower(), "category": t["category"], "premium": t["premium"],
             "version": t["version"], "description": t["description"], "tags": t["tags"], "occasion": t["occasion"],
-            "w": d["w"] if d else 420, "h": d["h"] if d else 594,
+            "w": size[0], "h": size[1],
             "path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
         })
 
