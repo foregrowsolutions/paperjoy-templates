@@ -2301,20 +2301,22 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Your photo in front of giant birthday letters.",
+   "version": 3,
+   "description": "Your photo in a gold ring with glossy balloons and a satin name ribbon.",
    "tags": [
     "birthday",
     "photo",
-    "modern",
-    "bold"
+    "balloons",
+    "gold",
+    "pink",
+    "elegant"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-big-photo/v2.json",
-   "bytes": 2165,
-   "sha256": "36d58deaa4dca1bd4c7b0a6ba5a584e91f9c62feacec58df56735f8990c26cd9"
+   "path": "templates/bd-big-photo/v3.json",
+   "bytes": 52699,
+   "sha256": "6280788dedc3e4ff678c7b3552beed783672098166fd1e4e222573d65dc9e8ca"
   },
   {
    "id": "bd-soft-leaves",
