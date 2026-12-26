@@ -354,44 +354,21 @@ def mix(a, b, t):
     return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in p)
 
 
-def balloon(cx, cy, d, tones, tilt=0, steps=None):
-    """A glossy round balloon: many thin layers from the dark edge to the lit side, then two reflections."""
-    dark, mid, light = tones
-    n = steps or max(9, round(d / 1.9))
-    out = [sh(CIRCLE, cx - d * .5 + 1.5, cy - d * .53 + 4, d, d * 1.08, "#5a1a2e", op=.13, rot=tilt)]
-    for i in range(n):
-        t = i / (n - 1)
-        k = 1 - .84 * t
-        col = mix(dark, mid, t / .45) if t < .45 else mix(mid, light, (t - .45) / .55)
-        w, h = d * k, d * 1.08 * k
-        out.append(sh(CIRCLE, cx - d * .17 * t - w / 2, cy - d * .19 * t - h / 2, w, h, col, rot=tilt))
-    out += [sh(CIRCLE, cx - d * .29, cy - d * .36, d * .2, d * .12, "#ffffff", op=.85, rot=-38), dot(cx + d * .27, cy + d * .27, d * .07, "#ffffff", .4)]
-    return out
-
-
-ROSE_B, BLUSH_B, WINE_B, GOLD_B, PEARL_B = (("#cf5a70", "#ec7f91", "#fbb0ba"), ("#e59ea2", "#f6b9ba", "#ffdcd8"), ("#6d1737", "#93264b", "#c4527a"),
-                                            ("#b98230", "#dba94c", "#f8d98f"), ("#e2cabf", "#f5e5dc", "#ffffff"))
 at(6044)
 BIG_NAME = card(
     lin(180, "#fff3ee", "#fbd0d2"),
-    # soft light behind the photo
     [dot(x, y, d, "#ffffff", o) for x, y, d, o in ((150, 122, 290, .22), (150, 122, 240, .25), (28, 286, 60, .25), (276, 262, 84, .22), (258, 344, 50, .2), (48, 352, 34, .22))],
-    confetti(24, 34, (8, 8, 292, 226), ["#d9a441", "#e7bd63", "#c2475f", "#ffffff"], avoid=[(48, 22, 252, 218)], size=(2.5, 6), kinds=("dot", "star", "square")),
-    # balloons behind the ring
-    balloon(238, 34, 50, WINE_B, 8), balloon(200, 20, 38, GOLD_B, -6), balloon(272, 66, 44, BLUSH_B, 12), balloon(59, 202, 48, WINE_B, 10), balloon(27, 172, 43, BLUSH_B, -8), balloon(97, 214, 29, GOLD_B, 14),
-    # a gold ring round the photo
-    dot(152, 128, 188, "#5a1a2e", .1), dot(150, 122, 186, "#a8721f"), dot(149.3, 121.3, 184, "#d39a3a"), dot(149, 121, 181, "#f6d98c"), dot(149.6, 121.6, 178, "#fff3c9"), dot(150, 122, 175.5, "#c58c30"), dot(150, 122, 172, "#ffffff"), dot(150, 122, 164, "#f9dcd9"),
-    ph(68, 40, 164, 164, r=82),
-    # balloons in front, clear of faces
-    balloon(236, 70, 30, PEARL_B, 6), balloon(263, 101, 34, ROSE_B, 10), balloon(218, 44, 24, ROSE_B), balloon(258, 131, 19, GOLD_B), balloon(280, 122, 15, PEARL_B),
-    balloon(59, 169, 31, PEARL_B, -8), balloon(36, 142, 34, ROSE_B, -10), balloon(82, 193, 25, ROSE_B), balloon(38, 113, 18, GOLD_B), balloon(18, 122, 14, WINE_B), balloon(113, 207, 17, PEARL_B),
-    tx("Happy Birthday", 6, 224, 288, 56, V, 41, "#7a1f3d", weight=700),
+    dot(150, 122, 172, "#ffffff"), ph(66, 38, 168, 168, r=84),
+    # the gold ring, balloons and confetti (tools/art/balloons.cpp), over the edge of the photo
+    pic("balloons-gold-ring.webp", 0, 0, 300, 375),
+    tx("Happy Birthday", 6, 226, 288, 56, V, 41, "#7a1f3d", weight=700),
     # a satin ribbon for the name
-    [[box(x, 291, 30, 25, "#6f1836"), sh(TRI, tx_, 297.5, 25, 12, mix("#fff3ee", "#fbd0d2", .81), rot=r_), ] for x, tx_, r_ in ((53, 46.5, 90), (217, 228.5, -90))],
-    box(70, 283, 160, 30, "#96254b", r=2), box(70, 283, 160, 10, "#b03a62", r=2, op=.7), box(70, 285.2, 160, .9, "#f0c96f"), box(70, 310, 160, .9, "#f0c96f"),
-    tx("Aanya", 74, 283, 152, 28, P, 17.5, "#fff3df", weight=700, ls=1.6, key="title"),
-    tx("May your day be as lovely as you are.", 24, 322, 252, 19, P, 12.5, "#6b3245", italic=True),
-    tx("— With love, Maa & Papa", 30, 341, 240, 24, H, 15, "#a13353", key="host"),
+    [[box(x, 292, 30, 25, "#6f1836"), sh(TRI, tx_, 298.5, 25, 12, mix("#fff3ee", "#fbd0d2", .81), rot=r_)] for x, tx_, r_ in ((53, 46.5, 90), (217, 228.5, -90))],
+    box(71, 287, 160, 30, "#5a1a2e", r=2, op=.16),
+    box(70, 284, 160, 30, "#96254b", r=2), box(70, 284, 160, 10, "#b03a62", r=2, op=.7), box(70, 286.2, 160, .9, "#f0c96f"), box(70, 311, 160, .9, "#f0c96f"),
+    tx("Aanya", 74, 284, 152, 28, P, 17.5, "#fff3df", weight=700, ls=1.6, key="title"),
+    tx("May your day be as lovely as you are.", 24, 323, 252, 19, P, 12.5, "#6b3245", italic=True),
+    tx("— With love, Maa & Papa", 30, 342, 240, 24, H, 15, "#a13353", key="host"),
 )
 
 at(6058)
@@ -644,7 +621,7 @@ MORE = [
     T("inv-haveli", "Haveli Door Wedding", _i, "Wedding", "A blue haveli door hung with marigold garlands.", ["wedding", "shaadi", "haveli", "rajasthani", "marigold"], HAVELI),
     T("inv-haldi", "Haldi & Mehendi", _i, "Wedding", "Sunny yellow invitation hung with marigold garlands.", ["haldi", "mehendi", "mehndi", "wedding", "marigold"], HALDI),
     # birthday cards
-    T("bd-big-photo", "Big Birthday Photo", _c, "Birthday", "Your photo in a gold ring with glossy balloons and a satin name ribbon.", ["birthday", "photo", "balloons", "gold", "pink", "elegant"], BIG_NAME, version=3),
+    T("bd-big-photo", "Big Birthday Photo", _c, "Birthday", "Your photo in a real-looking gold ring with glossy balloons and a satin name ribbon.", ["birthday", "photo", "balloons", "gold", "pink", "elegant"], BIG_NAME, version=4),
     T("bd-soft-leaves", "Soft Leaves Birthday", _c, "Birthday", "Handwritten wishes on warm beige with leafy branches.", ["birthday", "elegant", "leaves", "beige", "minimal"], SOFT, version=2),
     T("bd-blocks", "Bold Blocks Birthday", _c, "Birthday", "Happy Birthday in bright letter blocks.", ["birthday", "colourful", "bold", "letters", "fun"], BOLD),
 ]

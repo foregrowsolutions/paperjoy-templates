@@ -36,6 +36,14 @@ Design sizes, in units:
 - A4 poster: 300 × 424
 - Square post: 300 × 300
 
+## Real pictures in templates
+
+Put the picture (webp, png or jpg) in `tools/pictures/` and place it with `pic("file.webp", x, y, w, h)`. The build publishes it in `pictures/`, and the app downloads it together with the template.
+
+- A full card looks sharp at 1200 x 1500 pixels. All pictures of one template together can be at most 900 KB; WebP is the smallest.
+- Only add pictures we made or are allowed to share. This repository is public.
+- Pictures need Paperjoy 0.3.0 or later. Older versions ask for an app update when someone opens such a template.
+
 ## Festivals and when templates appear
 
 `tools/occasions.py` lists festivals and special days. A template linked to one with `occasion="diwali"` follows these rules:

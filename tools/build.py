@@ -3,6 +3,7 @@ Builds the files the Paperjoy app downloads:
 
   catalog.json                        list of templates, festival dates, sizes and checksums
   templates/<id>/v<version>.json      one editable template (the design or letterhead)
+  pictures/tpl-<checksum>.webp        pictures used inside templates (sources: tools/pictures, see pic() in dsl.py)
 
 Run from the repository root:   python3 tools/build.py
 Then commit and push. Phones see the change the next time they open the Templates tab online.
@@ -24,6 +25,7 @@ sys.path.insert(0, HERE)
 from base_templates import BASE  # noqa: E402
 from new_templates import NEW  # noqa: E402
 from occasions import OCCASIONS  # noqa: E402
+import dsl  # noqa: E402
 import text_fit  # noqa: E402
 import redesign  # noqa: E402
 from more_templates import MORE  # noqa: E402
@@ -37,7 +39,14 @@ BASE_OCCASIONS = {"fs-diwali": "diwali"}
 KINDS = {"Card", "Invite", "Poster", "Letterhead", "Resume"}
 EL_TYPES = {"text", "sticker", "shape", "image"}
 FONTS = {"Modern", "Elegant", "Script", "Handwritten", "Display"}
+# a template's pictures together: keeps downloads quick on mobile data
+MAX_PICTURES = 900 * 1024
 SHAPES = {"Rect", "Circle", "Pill", "Triangle", "Star", "Line"}
+
+
+def pictures(t):
+    """The published names of the pictures a template uses."""
+    return sorted({e["src"] for e in (t["design"] or {"els": []})["els"] if e.get("src")})
 
 
 def check(t, occasion_ids):
@@ -61,6 +70,9 @@ def check(t, occasion_ids):
             assert e["font"] in FONTS and e["text"].strip(), f"{where}: bad text element {e['id']}"
         if e["t"] == "shape":
             assert e["shape"] in SHAPES, f"{where}: bad shape {e['id']}"
+        if e.get("src"):
+            assert e["t"] == "image" and e["src"] in dsl.PICTURES, f"{where}: unknown picture {e['src']}"
+    assert sum(len(dsl.PICTURES[n]) for n in pictures(t)) <= MAX_PICTURES, f"{where}: its pictures are too big, make them smaller"
 
 
 def same(a, b, key=None):
@@ -100,7 +112,9 @@ def main():
     entries = []
     for t in templates:
         check(t, occasion_ids)
-        body = {"format": "paperjoy-template", "v": 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
+        names = pictures(t)
+        # v 2 = has pictures: apps too old to show them ask for an update instead
+        body = {"format": "paperjoy-template", "v": 2 if names else 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
         if t["kind"] == "Letterhead":
             body["letterhead"] = t["letterhead"]
         elif t["kind"] == "Resume":
@@ -128,6 +142,12 @@ def main():
             "w": size[0], "h": size[1],
             "path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
         })
+        for n in names:
+            os.makedirs(os.path.join(ROOT, "pictures"), exist_ok=True)
+            with open(os.path.join(ROOT, "pictures", n), "wb") as f:
+                f.write(dsl.PICTURES[n])
+        if names:
+            entries[-1]["pics"] = sum(len(dsl.PICTURES[n]) for n in names)
 
     out = os.path.join(ROOT, "catalog.json")
     updated = datetime.date.today().isoformat()

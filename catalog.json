@@ -2301,8 +2301,8 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 3,
-   "description": "Your photo in a gold ring with glossy balloons and a satin name ribbon.",
+   "version": 4,
+   "description": "Your photo in a real-looking gold ring with glossy balloons and a satin name ribbon.",
    "tags": [
     "birthday",
     "photo",
@@ -2314,9 +2314,10 @@
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-big-photo/v3.json",
-   "bytes": 52699,
-   "sha256": "6280788dedc3e4ff678c7b3552beed783672098166fd1e4e222573d65dc9e8ca"
+   "path": "templates/bd-big-photo/v4.json",
+   "bytes": 3199,
+   "sha256": "e629f32e06ffdc8c997fd16764ca969b92801de328b2844f26ad00377c3dbc92",
+   "pics": 134930
   },
   {
    "id": "bd-soft-leaves",
