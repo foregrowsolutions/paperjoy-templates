@@ -63,6 +63,20 @@ def check(t, occasion_ids):
             assert e["shape"] in SHAPES, f"{where}: bad shape {e['id']}"
 
 
+def same(a, b, key=None):
+    """True when two templates differ only by rounding (a Mac and GitHub can disagree in the last digit, or give -180 for 180)."""
+    if isinstance(a, bool) or isinstance(b, bool):
+        return a is b
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)):
+        d = abs(a - b)
+        return min(d % 360, 360 - d % 360) <= .11 if key == "rot" else d <= .0011
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(same(a[k], b[k], k) for k in a)
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(same(x, y) for x, y in zip(a, b))
+    return a == b
+
+
 def main():
     for t in BASE:
         t["occasion"] = BASE_OCCASIONS.get(t["id"])
@@ -100,6 +114,8 @@ def main():
         if os.path.exists(path):
             old = open(path, "rb").read()
             # a published version must never change: phones check its checksum
+            if old != data and same(json.loads(old), body):
+                data = old  # only rounding noise between computers: the published file stays as it is
             if old != data:
                 sys.exit(f"{rel} already exists with different content. Raise the version of '{t['id']}' instead of changing it.")
         else:
