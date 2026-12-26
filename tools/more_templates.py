@@ -373,15 +373,14 @@ BIG_NAME = card(
 
 at(6058)
 SOFT = card(
-    solid("#f5ebe0"),
-    dot(278, 36, 170, "#ecd6c5", .8), dot(16, 352, 180, "#ecd6c5", .8), dot(262, 366, 84, "#e3bfae", .6),
-    sprig(244, -4, 15, 206, "#b08968", n=8, leaf=(7, 21), bend=5, op=.9), sprig(284, 40, 13, 214, "#c9a27e", n=5, leaf=(6, 17), bend=6, op=.8),
-    sprig(26, 380, 14, 4, "#b08968", n=6, leaf=(7, 20), bend=3, op=.9), sprig(62, 382, 11, 24, "#c9a27e", n=5, leaf=(6, 16), bend=5, op=.8),
-    tx("Happy", 20, 73, 200, 74, V, 62, "#7f4f36", weight=700, align=LEFT),
-    tx("Birthday", 36, 142, 258, 82, V, 66, "#7f4f36", weight=700, key="title"),
-    st("🤍", 138, 222, 24),
-    tx("Wishing you a day as warm and wonderful as your heart.", 62, 250, 190, 42, P, 13, "#6b4a35", italic=True, lh=1.45),
-    tx("— Your Name", 80, 302, 160, 28, H, 18, "#a0522d", key="host"),
+    lin(170, "#fbf4ea", "#f3e6d8"),
+    # eucalyptus, dried leaves and roses in two corners (tools/art/botanical.cpp)
+    pic("eucalyptus-roses.webp", 0, 0, 300, 375),
+    tx("Happy", 30, 92, 166, 68, V, 54, "#7a4630", weight=700),
+    tx("Birthday", 25, 150, 256, 74, V, 58, "#7a4630", weight=700, key="title"),
+    divider(163, 228, 96, "#b98a5e"),
+    tx("Wishing you a day as warm and wonderful as your heart.", 67, 236, 192, 40, P, 13, "#5f4434", italic=True, lh=1.4),
+    tx("— Your Name", 88, 282, 150, 28, H, 18, "#9a4f2c", key="host"),
 )
 
 BLOCKS = [("H", "#ef476f", "#ffe1e8"), ("A", "#ffd166", "#7a4b00"), ("P", "#06a77d", "#d6fff3"), ("P", "#f78c3b", "#fff0e2"), ("Y", "#3a5bd9", "#dfe7ff"),
@@ -622,6 +621,6 @@ MORE = [
     T("inv-haldi", "Haldi & Mehendi", _i, "Wedding", "Sunny yellow invitation hung with marigold garlands.", ["haldi", "mehendi", "mehndi", "wedding", "marigold"], HALDI),
     # birthday cards
     T("bd-big-photo", "Big Birthday Photo", _c, "Birthday", "Your photo in a real-looking gold ring with glossy balloons and a satin name ribbon.", ["birthday", "photo", "balloons", "gold", "pink", "elegant"], BIG_NAME, version=4),
-    T("bd-soft-leaves", "Soft Leaves Birthday", _c, "Birthday", "Handwritten wishes on warm beige with leafy branches.", ["birthday", "elegant", "leaves", "beige", "minimal"], SOFT, version=2),
+    T("bd-soft-leaves", "Soft Leaves Birthday", _c, "Birthday", "Handwritten wishes framed by realistic eucalyptus leaves and cream roses.", ["birthday", "elegant", "leaves", "roses", "flowers", "beige"], SOFT, version=3),
     T("bd-blocks", "Bold Blocks Birthday", _c, "Birthday", "Happy Birthday in bright letter blocks.", ["birthday", "colourful", "bold", "letters", "fun"], BOLD),
 ]

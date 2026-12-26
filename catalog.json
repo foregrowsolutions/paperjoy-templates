@@ -2325,21 +2325,23 @@
    "kind": "card",
    "category": "Birthday",
    "premium": false,
-   "version": 2,
-   "description": "Handwritten wishes on warm beige with leafy branches.",
+   "version": 3,
+   "description": "Handwritten wishes framed by realistic eucalyptus leaves and cream roses.",
    "tags": [
     "birthday",
     "elegant",
     "leaves",
-    "beige",
-    "minimal"
+    "roses",
+    "flowers",
+    "beige"
    ],
    "occasion": null,
    "w": 300,
    "h": 375,
-   "path": "templates/bd-soft-leaves/v2.json",
-   "bytes": 12575,
-   "sha256": "af7bc943e95413cd416b2213813a72e8b815559a73399594fdbbbe77abda1a54"
+   "path": "templates/bd-soft-leaves/v3.json",
+   "bytes": 1488,
+   "sha256": "dcf51108be297b0d18d611927f5b32f7fbff9ec275593c34967c06178afd014d",
+   "pics": 183236
   },
   {
    "id": "bd-blocks",
