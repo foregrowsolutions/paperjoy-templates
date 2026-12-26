@@ -28,8 +28,8 @@ import text_fit  # noqa: E402
 import redesign  # noqa: E402
 from more_templates import MORE  # noqa: E402
 
-# Resumes need the app version that can lay them out. Turn this on once that version is on the phones.
-PUBLISH_RESUMES = False
+# Resumes need app version with the resume editor (26 December 2026); older versions skip them. False hides them from the catalogue.
+PUBLISH_RESUMES = True
 
 # occasions for the templates that came from the app
 BASE_OCCASIONS = {"fs-diwali": "diwali"}
