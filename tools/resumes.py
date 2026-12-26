@@ -7,6 +7,8 @@ and leaves every detail blank for them (or the AI) to fill in.
 To change one: edit it and raise its version. Section types: see RsType in the app.
 """
 
+import dsl
+
 
 def it(title="", org="", dates="", *points, note=""):
     d = {}
@@ -48,7 +50,9 @@ def add(id_, style, accent, name, title, email, city, link, summary, sections, t
     if person:
         skin, hair, shirt, kind = person
         h = lambda c: 0xFF000000 | int(c[1:], 16)
-        r["person"] = {"skin": h(skin), "hair": h(hair), "shirt": h(shirt), "kind": kind}
+        # pic: the HD portrait (tools/pictures/<id>.webp). Apps from before 0.4.0 don't know it and draw the simple person.
+        r["person"] = {"skin": h(skin), "hair": h(hair), "shirt": h(shirt), "kind": kind, "pic": dsl.picture(f"{id_}.webp")}
+        version = max(version, 2)
     RESUMES.append({"id": id_, "version": version, "description": description, "tags": ["resume", "cv", "job"] + tags, "resume": r})
 
 
@@ -371,4 +375,8 @@ if __name__ == "__main__":
     p = sys.argv[1]
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(RESUMES, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    pics = os.path.join(os.path.dirname(p), "template-pictures")
+    os.makedirs(pics, exist_ok=True)
+    for old in set(os.listdir(pics)) - set(dsl.PICTURES): os.remove(os.path.join(pics, old))
+    for n, data in dsl.PICTURES.items(): open(os.path.join(pics, n), "wb").write(data)
     print(len(RESUMES), "resumes,", os.path.getsize(p) // 1024, "KB")

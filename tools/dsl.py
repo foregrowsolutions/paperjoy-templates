@@ -93,6 +93,14 @@ def ph(x, y, w, h, r=12, border=0):
     return {"id": _id(), "t": "image", "x": _num(x), "y": _num(y), "w": _num(w), "h": _num(h), "r": _num(r), "border": _num(border)}
 
 
+def picture(file):
+    """The published name of a file in tools/pictures; its contents are remembered for the build."""
+    data = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pictures", file), "rb").read()
+    name = f"tpl-{hashlib.sha256(data).hexdigest()[:32]}.{file.rsplit('.', 1)[1]}"
+    PICTURES[name] = data
+    return name
+
+
 def pic(file, x, y, w, h, r=0, op=1, rot=0, lock=True):
     """
     A real picture from tools/pictures (webp, png or jpg). It is published in pictures/ under a name made from its
@@ -100,10 +108,9 @@ def pic(file, x, y, w, h, r=0, op=1, rot=0, lock=True):
     lock: taps in the editor go through it to what lies behind. Needs the app from 26 December 2026 or later.
     Only use pictures we made or may share: this repository is public.
     """
-    data = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pictures", file), "rb").read()
+    name = picture(file)
     e = {"id": _id(), "t": "image", "x": _num(x), "y": _num(y), "w": _num(w), "h": _num(h), "r": _num(r), "border": 0,
-         "src": f"tpl-{hashlib.sha256(data).hexdigest()[:32]}.{file.rsplit('.', 1)[1]}"}
-    PICTURES[e["src"]] = data
+         "src": name}
     if op != 1: e["op"] = _num(op)
     if rot: e["rot"] = _num(rot)
     if lock: e["lock"] = True

@@ -30,6 +30,8 @@ import text_fit  # noqa: E402
 import redesign  # noqa: E402
 from more_templates import MORE  # noqa: E402
 import birthday_pictures  # noqa: E402
+import festival_pictures  # noqa: E402
+from shop_posters import SHOP  # noqa: E402
 
 # Resumes need app version with the resume editor (26 December 2026); older versions skip them. False hides them from the catalogue.
 PUBLISH_RESUMES = True
@@ -47,7 +49,8 @@ SHAPES = {"Rect", "Circle", "Pill", "Triangle", "Star", "Line"}
 
 def pictures(t):
     """The published names of the pictures a template uses."""
-    return sorted({e["src"] for e in (t["design"] or {"els": []})["els"] if e.get("src")})
+    person = (t.get("resume") or {}).get("person") or {}
+    return sorted({e["src"] for e in (t["design"] or {"els": []})["els"] if e.get("src")} | {p for p in [person.get("pic")] if p})
 
 
 def check(t, occasion_ids):
@@ -98,6 +101,8 @@ def main():
     redesign.apply(templates)
     templates = templates + MORE
     birthday_pictures.apply(templates)
+    festival_pictures.apply(templates)
+    templates = templates + SHOP
     # resumes hold words, not placed pieces: the app lays them out, so the two steps above don't apply
     if PUBLISH_RESUMES:
         from resumes import templates as resume_templates
@@ -115,8 +120,8 @@ def main():
     for t in templates:
         check(t, occasion_ids)
         names = pictures(t)
-        # v 2 = has pictures: apps too old to show them ask for an update instead
-        body = {"format": "paperjoy-template", "v": 2 if names else 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
+        # v 2 = has pictures: apps too old to show them ask for an update instead (a resume still works there, with a simple drawing)
+        body = {"format": "paperjoy-template", "v": 2 if names and t["design"] else 1, "id": t["id"], "version": t["version"], "kind": t["kind"].lower()}
         if t["kind"] == "Letterhead":
             body["letterhead"] = t["letterhead"]
         elif t["kind"] == "Resume":

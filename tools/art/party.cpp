@@ -112,6 +112,11 @@ struct Halo { double x, y, rx, ry; V c; double a; bool disc; }; static vector<Ha
 static V paper{.67, .58, .56}, skyLo{.34, .26, .25}, skyHi{.95, .87, .84}; static double skyK = .62, expo = .80, darkA = .30, darkB = .17; static V darkC{.10, .012, .03};
 static void addLight(V dir, double hw, double hh, V L) { V n = norm(dir), r = norm(cross({0, 1, 0}, n)); lights.push_back({n, r, cross(n, r), hw, hh, L}); }
 
+struct Hole { double x, y, w, h, r; bool has(double px, double py) const { double dx = fabs(px - x - w / 2) - (w / 2 - r), dy = fabs(py - y - h / 2) - (h / 2 - r); return hypot(max(dx, 0.0), max(dy, 0.0)) + min(0.0, max(dx, dy)) <= r; } }; static vector<Hole> holes;  // photo spots: no shadow or glow falls on them
+struct Powder { double x, y, r; V c; double a, seed; }; static vector<Powder> powders;       // clouds of Holi colour
+static double lattice(double x, double y) { auto h = [](int i, int j) { uint32_t n = i * 374761393u + j * 668265263u; n = (n ^ (n >> 13)) * 1274126177u; return ((n ^ (n >> 16)) & 65535) / 65535.0; }; int i = (int)floor(x), j = (int)floor(y); double u = x - i, v = y - j; u = u * u * (3 - 2 * u); v = v * v * (3 - 2 * v); return (h(i, j) * (1 - u) + h(i + 1, j) * u) * (1 - v) + (h(i, j + 1) * (1 - u) + h(i + 1, j + 1) * u) * v; }
+static double cloudy(double x, double y) { double s = 0, a = .5; for (int k = 0; k < 6; k++) { s += a * lattice(x, y); x = x * 2.03 + 17.1; y = y * 2.03 + 5.3; a *= .5; } return s; }
+
 // ---- finding what a ray meets
 struct Node { V lo, hi; int l, r, first, count; }; static vector<Node> nodes;
 static int build(int a, int b) {
@@ -175,9 +180,13 @@ static double tone(double x) { x = max(0.0, x) * expo; x = (x * (2.51 * x * .62 
 
 #include "party_things.inc"
 #include "party_scenes.inc"
+#include "festival_things.inc"
+#include "festival_scenes.inc"
+#include "people_scenes.inc"
+#include "poster_scenes.inc"
 
 int main(int argc, char** argv) {
-    int K = atoi(argv[3]), N = atoi(argv[4]); scene(argv[1]); const int W = 300 * K, H = (int)CH * K;
+    int K = atoi(argv[3]), N = atoi(argv[4]); if (!person(argv[1]) && !posters(argv[1])) { scene(argv[1]); if (tris.empty()) festival(argv[1]); } const int W = 300 * K, H = (int)CH * K;
     if (lights.empty()) { addLight({-.62, .70, .62}, .52, .42, V{1, .97, .94} * 6.2); addLight({.86, .30, .62}, .16, .62, V{1, .95, .92} * 3.4); addLight({.05, .9, -.1}, .9, .25, V{1, .93, .9} * 1.6); }
     nodes.reserve(tris.size()); build(0, tris.size()); fprintf(stderr, "%s: %zu triangles\n", argv[1], tris.size());
     vector<float> out((size_t)W * H * 4); atomic<int> row{0}; vector<thread> pool;
@@ -190,8 +199,10 @@ int main(int argc, char** argv) {
                     if (q.m->glass) { double k = .045 + .95 * pow(1 - max(0.0, -dot(q.n, d)), 3.2); V c = shade(q.p + q.g * .02, d - q.n * (2 * dot(d, q.n)), r, 1, true) * k; double a = min(1.0, max(k * .7, top(c) * .8)); sum = sum + c * left; al += a * left; left *= 1 - a; o = q.p + d * .02; continue; }
                     V v = look(q, d, r, 0, true); double m = top(v); if (m > 9) v = v * (9 / m); sum = sum + v * left; al += left; done = true; }
                 if (done) continue;
+                bool hole = false; for (auto& g : holes) hole |= g.has(px, py); if (hole) continue;
                 V p{px, CH - py, 0}; double full = 0, seen = 0; direct(p, {0, 0, 1}, r, &full, &seen); Hit q; bool amb = trace(p + V{0, 0, .02}, around({0, 0, 1}, r), q, true); double dark = darkA * (1 - seen / full) + darkB * (amb ? 1 : 0);
                 sum = sum + darkC * (dark * left); al += dark * left; left *= 1 - dark;
+                for (auto& g : powders) { double dx = (px - g.x) / g.r, dy = (py - g.y) / g.r, e = hypot(dx, dy); if (e > 1.5) continue; double w = cloudy(dx * 2.2 + g.seed, dy * 2.2 + 3), n = cloudy(dx * 2.6 + w * 1.6 + g.seed * 3, dy * 2.6 + w * 1.6), a = g.a * step(.02, .42, n * 1.25 + .28 - e * .95), k = .72 + .62 * cloudy(dx * 4.2 + g.seed + w, dy * 4.2 - w); double grain = lattice(px * 5, py * 5); if (e > .7 && grain > .86) a = max(a, .75 * (1 - step(.8, 1.45, e))); sum = sum + mix(g.c * k, {1, 1, 1}, .10 * step(.55, .8, n)) * (a * left); al += a * left; left *= 1 - a; }
                 for (auto& g : halos) { double e = hypot((px - g.x) / g.rx, (py - g.y) / g.ry), a = g.disc ? g.a * (1 - step(.93, 1, e)) * (.75 + .25 * e) : e < 1 ? g.a * pow(1 - e * e, 2.2) : 0; sum = sum + g.c * (a * left); al += a * left; left *= 1 - a; }
             }
             float* o = &out[((size_t)y * W + x) * 4]; double k = al > 0 ? 1 / al : 0; { double a = tone(sum.x * k), b = tone(sum.y * k), c = tone(sum.z * k), g = .3 * a + .59 * b + .11 * c; auto v = [&](double x) { return (float)clamp01(g + (x - g) * 1.14); }; o[0] = v(a); o[1] = v(b); o[2] = v(c); } o[3] = min(1.0, al / N);
