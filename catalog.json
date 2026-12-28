@@ -297,7 +297,7 @@
    "title": "Golden Ring 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Your photo in a golden ornament hanging over a snowy night.",
    "tags": [
@@ -324,7 +324,7 @@
    "title": "Candy Cabin 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A candy-cane frame next to a cosy log cabin.",
    "tags": [
@@ -351,7 +351,7 @@
    "title": "Red Rose Heart 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A golden heart frame with deep red roses.",
    "tags": [
@@ -378,7 +378,7 @@
    "title": "Paris Nights 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Fireworks over Paris and your photo in a gold frame.",
    "tags": [
@@ -432,7 +432,7 @@
    "title": "Gold Toast 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Black and gold balloons and two glasses for a toast.",
    "tags": [
@@ -460,7 +460,7 @@
    "title": "Magic Globe 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Your photo inside a snow globe with a tree and gifts.",
    "tags": [
@@ -488,7 +488,7 @@
    "title": "Winter Cottage 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A log cottage and a street lamp on a quiet winter evening.",
    "tags": [
@@ -542,7 +542,7 @@
    "title": "City Signpost 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A wooden signpost by a snowy city skyline.",
    "tags": [
@@ -569,7 +569,7 @@
    "title": "Moon & Teddy 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A golden moon, a white teddy and your photo.",
    "tags": [
@@ -597,7 +597,7 @@
    "title": "Rose Bouquet Heart 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Red and white roses beside a golden heart.",
    "tags": [
@@ -625,7 +625,7 @@
    "title": "Moonlit Deer 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A deer under the winter moon beside your photo.",
    "tags": [
@@ -652,7 +652,7 @@
    "title": "Snow Buddy 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A happy snowman in a red hat holds your photo.",
    "tags": [
@@ -679,7 +679,7 @@
    "title": "Glowing Hearts 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Glowing hearts and sparklers around your photo.",
    "tags": [
@@ -707,7 +707,7 @@
    "title": "Lantern Light 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A warm lantern on a fir branch in the snow.",
    "tags": [
@@ -734,7 +734,7 @@
    "title": "Tower Lights 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A five-sided gold frame above a city of lights.",
    "tags": [
@@ -816,7 +816,7 @@
    "title": "Black & Gold Stars 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Golden stars on black with your photo in a gold frame.",
    "tags": [
@@ -843,7 +843,7 @@
    "title": "Pink Rose Heart 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Soft pink roses and a rose-gold heart.",
    "tags": [
@@ -870,7 +870,7 @@
    "title": "City Fireworks 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Big fireworks over the city at midnight.",
    "tags": [
@@ -924,7 +924,7 @@
    "title": "Champagne Glow 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Two glasses in a warm golden glow.",
    "tags": [
@@ -951,7 +951,7 @@
    "title": "Sunset Beach 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A happy jump at sunset by the sea.",
    "tags": [
@@ -978,7 +978,7 @@
    "title": "Red Bow & Baubles 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Red and gold baubles with a big red bow.",
    "tags": [
@@ -1005,7 +1005,7 @@
    "title": "Tree of Lights 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A tree drawn in golden light on black.",
    "tags": [
@@ -1032,7 +1032,7 @@
    "title": "Heart of Roses 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A heart made of red roses around your photo.",
    "tags": [
@@ -1059,7 +1059,7 @@
    "title": "Balloon Ride 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Hot-air balloons over green hills.",
    "tags": [
@@ -1088,7 +1088,7 @@
    "title": "Violet Fireworks 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Violet fireworks around a golden ring.",
    "tags": [
@@ -1115,7 +1115,7 @@
    "title": "Tall Snowman 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A snowman holds the New Year board, your photo above.",
    "tags": [
@@ -1142,7 +1142,7 @@
    "title": "White & Gold Balloons 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "White and gold balloons around a six-sided gold frame.",
    "tags": [
@@ -1169,7 +1169,7 @@
    "title": "Tulips & Daisies 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Pink tulips and daisies in a photo vase.",
    "tags": [
@@ -1196,7 +1196,7 @@
    "title": "Harbour Lights 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Fireworks over a harbour city at night.",
    "tags": [
@@ -1278,7 +1278,7 @@
    "title": "Neon Heart 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A glowing neon heart and violet fireworks.",
    "tags": [
@@ -1305,7 +1305,7 @@
    "title": "Family Sunset 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A family walking at sunset beside your photo.",
    "tags": [
@@ -1332,7 +1332,7 @@
    "title": "Golden Blooms 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Cream roses and golden leaves on black.",
    "tags": [
@@ -1360,7 +1360,7 @@
    "title": "Fireworks Night 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Your photo in a golden ring under a sky full of fireworks.",
    "tags": [
@@ -1409,7 +1409,7 @@
    "title": "Golden Balloons 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Golden balloons spell the year around your photo.",
    "tags": [
@@ -1434,7 +1434,7 @@
    "title": "You & Me 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Two instant photos side by side, for you and your partner.",
    "tags": [
@@ -1509,7 +1509,7 @@
    "title": "You in 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Your photo sits inside the zero of a giant 2027.",
    "tags": [
@@ -1533,7 +1533,7 @@
    "title": "Hello 2027 Memories",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Three photos on a string of lights: goodbye 2026, hello 2027.",
    "tags": [
@@ -1558,7 +1558,7 @@
    "title": "Neon 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Glowing neon frame for friends and parties.",
    "tags": [
@@ -1583,7 +1583,7 @@
    "title": "Rose Garden 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Soft roses and gold around your photo.",
    "tags": [
@@ -1608,7 +1608,7 @@
    "title": "Snow Globe 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Your photo inside a snow globe.",
    "tags": [
@@ -1657,7 +1657,7 @@
    "title": "Family Rings 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "Three gold rings for the whole family.",
    "tags": [
@@ -1682,7 +1682,7 @@
    "title": "Naya Saal Mubarak 2027",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 1,
    "description": "A palace window with your photo, in warm Indian colours.",
    "tags": [
@@ -2698,7 +2698,7 @@
    "title": "Golden Diwali",
    "kind": "card",
    "category": "Festivals",
-   "premium": false,
+   "premium": true,
    "version": 4,
    "description": "A golden diya inside a marigold wreath, with a row of glowing lamps.",
    "tags": [
@@ -2952,7 +2952,7 @@
    "title": "Garba Night",
    "kind": "invite",
    "category": "Festival Announcements",
-   "premium": false,
+   "premium": true,
    "version": 5,
    "description": "Dandiya sticks, a dhol, a glowing garbo and party lights.",
    "tags": [
@@ -3189,7 +3189,7 @@
    "title": "Royal Maroon",
    "kind": "letterhead",
    "category": "Letterhead",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "Maroon and gold crest with a framed page, for trusts, schools and family businesses.",
    "tags": [
@@ -3253,7 +3253,7 @@
    "title": "Navy Corner",
    "kind": "letterhead",
    "category": "Letterhead",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "Confident navy and orange facets for builders, agencies and traders.",
    "tags": [
@@ -3297,7 +3297,7 @@
    "title": "Unicorn Dreams",
    "kind": "card",
    "category": "Birthday",
-   "premium": false,
+   "premium": true,
    "version": 4,
    "description": "A sweet 3D unicorn, a rainbow and a golden crown on your photo.",
    "tags": [
@@ -3323,7 +3323,7 @@
    "title": "Golden Fifty",
    "kind": "card",
    "category": "Birthday",
-   "premium": false,
+   "premium": true,
    "version": 4,
    "description": "A golden laurel wreath around the big number, with black and gold balloons. Change 50 to any age.",
    "tags": [
@@ -3348,7 +3348,7 @@
    "title": "Birthday Bestie",
    "kind": "card",
    "category": "Birthday",
-   "premium": false,
+   "premium": true,
    "version": 4,
    "description": "Shiny foil hearts, cupcakes and donuts around a photo of you two.",
    "tags": [
@@ -3728,7 +3728,7 @@
    "title": "Cold Coffee",
    "kind": "poster",
    "category": "Promotional Posters",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "A tall cold coffee in an arched window, for cafés.",
    "tags": [
@@ -3840,7 +3840,7 @@
    "title": "Palace Arch Wedding",
    "kind": "invite",
    "category": "Wedding",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "Ivory palace arch on maroon with hanging flowers.",
    "tags": [
@@ -3906,7 +3906,7 @@
    "title": "Big Birthday Photo",
    "kind": "card",
    "category": "Birthday",
-   "premium": false,
+   "premium": true,
    "version": 5,
    "description": "Your photo in a real-looking gold ring with glossy balloons and a satin name ribbon.",
    "tags": [
@@ -3979,7 +3979,7 @@
    "title": "Coming Soon",
    "kind": "poster",
    "category": "Business Opening",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "Velvet curtains open on a mystery gift. For a new shop, product or event.",
    "tags": [
@@ -4103,7 +4103,7 @@
    "title": "Right Hand",
    "kind": "resume",
    "category": "More colour and character",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "An arched photo in a soft side panel, for office and corporate roles.",
    "tags": [
@@ -4128,7 +4128,7 @@
    "title": "Masthead",
    "kind": "resume",
    "category": "More colour and character",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "A bold colour band with your photo and three results.",
    "tags": [
@@ -4379,7 +4379,7 @@
    "title": "Night Mode",
    "kind": "resume",
    "category": "Latest",
-   "premium": false,
+   "premium": true,
    "version": 2,
    "description": "A dark page with a link to your work. Made for sharing on screen, not for printing.",
    "tags": [

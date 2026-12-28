@@ -36,6 +36,10 @@ Design sizes, in units:
 - A4 poster: 300 × 424
 - Square post: 300 × 300
 
+## Free and premium
+
+`tools/premium.py` lists the premium designs. The app plays one short ad before their download; every other design is free. Changing the list needs no new version of a design and no app update.
+
 ## Real pictures in templates
 
 Put the picture (webp, png or jpg) in `tools/pictures/` and place it with `pic("file.webp", x, y, w, h)`. The build publishes it in `pictures/`, and the app downloads it together with the template.

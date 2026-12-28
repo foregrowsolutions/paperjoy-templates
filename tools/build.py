@@ -32,6 +32,7 @@ from more_templates import MORE  # noqa: E402
 import birthday_pictures  # noqa: E402
 import festival_pictures  # noqa: E402
 from shop_posters import SHOP  # noqa: E402
+from premium import PREMIUM  # noqa: E402
 from new_year_photo import NEW_YEAR_PHOTO  # noqa: E402
 from new_year_frames import NEW_YEAR_FRAMES  # noqa: E402
 
@@ -134,6 +135,9 @@ def main():
         from resumes import templates as resume_templates
         templates = templates + resume_templates()
     ids = [t["id"] for t in templates]
+    assert PREMIUM <= set(ids), f"premium.py names unknown templates: {PREMIUM - set(ids)}"
+    for t in templates:
+        t["premium"] = t["id"] in PREMIUM
     dup = {i for i in ids if ids.count(i) > 1}
     assert not dup, f"repeated template ids: {dup}"
     occasion_ids = {o["id"] for o in OCCASIONS}
