@@ -33,6 +33,7 @@ import birthday_pictures  # noqa: E402
 import festival_pictures  # noqa: E402
 from shop_posters import SHOP  # noqa: E402
 from new_year_photo import NEW_YEAR_PHOTO  # noqa: E402
+from new_year_frames import NEW_YEAR_FRAMES  # noqa: E402
 
 # Resumes need app version with the resume editor (26 December 2026); older versions skip them. False hides them from the catalogue.
 PUBLISH_RESUMES = True
@@ -127,7 +128,7 @@ def main():
     templates = templates + SHOP
     fit_phone_fonts(templates)
     # first in the list: the app shows new designs in this order
-    templates = NEW_YEAR_PHOTO + templates
+    templates = NEW_YEAR_FRAMES + NEW_YEAR_PHOTO + templates
     # resumes hold words, not placed pieces: the app lays them out, so the two steps above don't apply
     if PUBLISH_RESUMES:
         from resumes import templates as resume_templates
